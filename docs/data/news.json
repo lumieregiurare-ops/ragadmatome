@@ -1,8 +1,26 @@
 {
-  "updatedAt": "2026-11-29T18:00:17.037Z",
+  "updatedAt": "2026-11-29T18:30:33.213Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
+    {
+      "id": "55ffff6b3729",
+      "title": "ラグナロクオンライン24周年イベントや記念キャンペーンを開催へ",
+      "url": "https://news.dellows.jp/1323231/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-11-29T13:19:14.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1323231_1.jpg",
+      "scope": "series",
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "63706cd083be",
       "title": "タイ代表の無敗4連覇に地元が沸いた。賞金総額約2900万円の「ラグナロク」公式eスポーツ3大世界大会をレポート［Ragnarok Festa 2026］",
