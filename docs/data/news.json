@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:00:18.386Z",
+  "updatedAt": "2026-11-29T19:30:19.303Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -98,23 +98,6 @@
       "summary": "",
       "publishedAt": "2026-11-26T21:30:22.000Z",
       "image": "https://prcdn.freetls.fastly.net/release_image/25063/2207/25063-2207-bce65a4c2712f07148cbc0cef085226d-780x420.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "3fff7aa4b2f6",
-      "title": "アピリッツ、ガンホーの「ラグナロクオンラインシリーズ公式ポータル」を設計・構築",
-      "url": "https://news.nicovideo.jp/watch/nw20036674?news_ref",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-11-26T19:15:22.000Z",
-      "image": "",
       "scope": "series",
       "categories": [
         "news"
