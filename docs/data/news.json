@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:30:19.324Z",
+  "updatedAt": "2026-11-29T13:00:18.045Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -117,23 +117,6 @@
       "scope": "series",
       "categories": [
         "release",
-        "campaign"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "c2e084bf24ea",
-      "title": "「ラグナロクオンライン」24周年記念パッケージが11月26日発売！ 新装備5種やVTuber用モデル4体を収録",
-      "url": "https://www.appbank.net/2026/11/26/game/3178738.php",
-      "host": "appbank.net",
-      "source": "AppBank",
-      "summary": "",
-      "publishedAt": "2026-11-26T12:30:22.000Z",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/11/20261126_163659_112_01.webp",
-      "scope": "series",
-      "categories": [
         "campaign"
       ],
       "systems": [],
