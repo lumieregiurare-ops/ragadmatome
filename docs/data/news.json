@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:30:23.630Z",
+  "updatedAt": "2026-12-01T15:00:24.794Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -68,24 +68,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "55ffff6b3729",
-      "title": "ラグナロクオンライン24周年イベントや記念キャンペーンを開催へ",
-      "url": "https://news.dellows.jp/1323231/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-11-29T13:19:14.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1323231_1.jpg",
-      "scope": "series",
-      "categories": [
-        "campaign",
-        "event"
       ],
       "systems": [],
       "viaGoogle": false,
