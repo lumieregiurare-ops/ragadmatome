@@ -1,8 +1,26 @@
 {
-  "updatedAt": "2026-12-01T09:00:19.164Z",
+  "updatedAt": "2026-12-01T09:30:19.088Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
+    {
+      "id": "93b56068546e",
+      "title": "ラグナロクオンライン、24周年記念で163時間RAGホーダイ開催",
+      "url": "https://news.dellows.jp/1452250/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-01T09:06:25.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1452250_1.jpg",
+      "scope": "series",
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "e2cc5fff0133",
       "title": "【ラグナロクオンライン】アニバーサリー記念「163時間RAGホーダイ」開催！",
@@ -36,7 +54,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "42e8faf04e80",
