@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:13:03.892Z",
+  "updatedAt": "2026-12-02T19:13:12.762Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -27,6 +27,13 @@
           "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612341946",
           "source": "ｄメニューニュース",
           "publishedAt": "2026-12-02T07:55:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『ラグナロク：アドベンチャーズ』延期されていた正式サービス開始日が12月9日に決定。事前登録特典もポリンジャージのレシピなど新たな特典が追加",
+          "url": "https://www.famitsu.com/article/202612/95845",
+          "source": "ファミ通",
+          "publishedAt": "2026-12-02T06:50:00.000Z",
           "isPR": false
         },
         {
@@ -62,13 +69,6 @@
           "url": "https://news.dellows.jp/1482234/",
           "source": "Dellows News",
           "publishedAt": "2026-12-02T03:36:56.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『ラグナロク：アドベンチャーズ』延期されていた正式サービス開始日が12月9日に決定。事前登録特典もポリンジャージのレシピなど新たな特典が追加",
-          "url": "https://www.famitsu.com/article/202612/95845",
-          "source": "ファミ通",
-          "publishedAt": "2026-12-01T09:39:00.000Z",
           "isPR": false
         }
       ]
@@ -138,6 +138,24 @@
       "summary": "",
       "publishedAt": "2026-12-02T07:55:00.000Z",
       "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612341946.jpg",
+      "scope": "ragad",
+      "categories": [
+        "release",
+        "campaign"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "38912b0e812f",
+      "title": "『ラグナロク：アドベンチャーズ』延期されていた正式サービス開始日が12月9日に決定。事前登録特典もポリンジャージのレシピなど新たな特典が追加",
+      "url": "https://www.famitsu.com/article/202612/95845",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-02T06:50:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/95845/thumbnail_zGCC.jpg?x=1280",
       "scope": "ragad",
       "categories": [
         "release",
@@ -273,18 +291,17 @@
       "isNew": false
     },
     {
-      "id": "38912b0e812f",
-      "title": "『ラグナロク：アドベンチャーズ』延期されていた正式サービス開始日が12月9日に決定。事前登録特典もポリンジャージのレシピなど新たな特典が追加",
-      "url": "https://www.famitsu.com/article/202612/95845",
-      "host": "famitsu.com",
-      "source": "ファミ通",
+      "id": "f7f64d96cc35",
+      "title": "＜画像17 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52056.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
       "summary": "",
-      "publishedAt": "2026-12-01T09:39:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/95845/thumbnail_zGCC.jpg?x=1280",
-      "scope": "ragad",
+      "publishedAt": "2026-12-01T09:39:35.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
       "categories": [
-        "release",
-        "campaign"
+        "news"
       ],
       "systems": [],
       "viaGoogle": false,
@@ -306,7 +323,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17dfeebc3b46",
