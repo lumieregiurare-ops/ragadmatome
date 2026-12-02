@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:30:22.004Z",
+  "updatedAt": "2026-12-02T09:00:20.432Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -84,17 +84,17 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "94fddf23ff83",
       "title": "『ラグナロク：アドベンチャーズ』12月9日配信決定！延期経てスマホ向けオートバトルRPGがついに登場",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQaFZIaGljTzlkdFdOZlVfbC10QWxpcWJkRThSTDZOYjRXcHNucUdTYm1BbEw2M1d2bDY3b1BubWtHdXFMYmNJQ0JtS2tlNzB6akFQaUlxRi1CeFFRN3Z3dmZlZktlMkFOVHhKVmJuaHFCZ3hJbFBlY0hONTN1TjZCRUR5bjRlemtIN1dMMEVnaEl4TjRzaW5LOUM0M0dVV0dEclNHUVdFajg1TjQwcWVvaFNZSHVHYnNicmxOT0dsRXBjSl8xYVhFX0NnRjZmbnU2MUhuOWM5VUNLbHlPbjFSSjM4ZnBVd0o1dGJBeUJ6Qm9ySTd4ZlFZVTNCNFQtZFptUTVSWk12R1hGd2dma0lRZlFDc3hXM3pzMjVTaEVTTmJqWHE3MDZ3YTQxMTY0blBCUTRuUDc4SG0?oc=5",
+      "url": "https://gogotsu.com/archives/75818",
       "host": "gogotsu.com",
       "source": "ゴゴ通信",
       "summary": "",
       "publishedAt": "2026-12-02T08:03:00.000Z",
-      "image": "",
+      "image": "https://gogotsu.com/wp-content/uploads/2026/12/kt-ai-news-75818-20261202080346.jpg",
       "scope": "ragad",
       "categories": [
         "release"
@@ -102,8 +102,8 @@
       "systems": [
         "auto-battle"
       ],
-      "viaGoogle": true,
-      "isNew": true
+      "viaGoogle": false,
+      "isNew": false
     },
     {
       "id": "38912b0e812f",
@@ -213,6 +213,24 @@
       "isNew": false
     },
     {
+      "id": "e2cc5fff0133",
+      "title": "【ラグナロクオンライン】アニバーサリー記念「163時間RAGホーダイ」開催！",
+      "url": "https://prtimes.jp/main/html/rd/p/000002209.000025063.html",
+      "host": "prtimes.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-01T15:45:12.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2209/25063-2209-79f70f7bba5c3eb6b2f6a8b0d6f09308-780x420.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "scope": "series",
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "ad8f0aba5b78",
       "title": "＜画像15 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
       "url": "https://www.walkerplus.com/article/14387/image52054.html",
@@ -230,31 +248,14 @@
       "isNew": false
     },
     {
-      "id": "f7f64d96cc35",
-      "title": "＜画像17 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
-      "url": "https://www.walkerplus.com/article/14387/image52056.html",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
+      "id": "93b56068546e",
+      "title": "ラグナロクオンライン、24周年記念で163時間RAGホーダイ開催",
+      "url": "https://news.dellows.jp/1452250/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
       "summary": "",
-      "publishedAt": "2026-12-01T09:39:35.000Z",
-      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "e2cc5fff0133",
-      "title": "【ラグナロクオンライン】アニバーサリー記念「163時間RAGホーダイ」開催！",
-      "url": "https://prtimes.jp/main/html/rd/p/000002209.000025063.html",
-      "host": "prtimes.jp",
-      "source": "PR TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-01T02:12:12.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2209/25063-2209-79f70f7bba5c3eb6b2f6a8b0d6f09308-780x420.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "publishedAt": "2026-12-01T09:06:25.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1452250_1.jpg",
       "scope": "series",
       "categories": [
         "campaign",
@@ -262,7 +263,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "17dfeebc3b46",
