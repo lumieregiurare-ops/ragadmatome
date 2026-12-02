@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:00:20.432Z",
+  "updatedAt": "2026-12-02T09:30:21.331Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -9,7 +9,7 @@
       "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612341946",
       "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612341946.jpg",
       "leadSource": "ｄメニューニュース",
-      "publishedAt": "2026-12-02T08:06:51.000Z",
+      "publishedAt": "2026-12-02T07:55:00.000Z",
       "sourceCount": 7,
       "articleCount": 7,
       "categories": [
@@ -69,24 +69,6 @@
   ],
   "items": [
     {
-      "id": "aee36b5b5e85",
-      "title": "「ラグナロク：アドベンチャーズ」が12月9日から正式サービス開始！カウントダウンキャンペーンや事前登録特典の追加も",
-      "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612341946",
-      "host": "topics.smt.docomo.ne.jp",
-      "source": "ｄメニューニュース",
-      "summary": "",
-      "publishedAt": "2026-12-02T08:06:51.000Z",
-      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612341946.jpg",
-      "scope": "ragad",
-      "categories": [
-        "release",
-        "campaign"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "94fddf23ff83",
       "title": "『ラグナロク：アドベンチャーズ』12月9日配信決定！延期経てスマホ向けオートバトルRPGがついに登場",
       "url": "https://gogotsu.com/archives/75818",
@@ -102,6 +84,24 @@
       "systems": [
         "auto-battle"
       ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "aee36b5b5e85",
+      "title": "「ラグナロク：アドベンチャーズ」が12月9日から正式サービス開始！カウントダウンキャンペーンや事前登録特典の追加も",
+      "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612341946",
+      "host": "topics.smt.docomo.ne.jp",
+      "source": "ｄメニューニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T07:55:00.000Z",
+      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612341946.jpg",
+      "scope": "ragad",
+      "categories": [
+        "release",
+        "campaign"
+      ],
+      "systems": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -263,7 +263,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17dfeebc3b46",
