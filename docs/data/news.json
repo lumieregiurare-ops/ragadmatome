@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-02T01:00:26.487Z",
+  "updatedAt": "2026-12-02T01:30:20.986Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
+    {
+      "id": "ad8f0aba5b78",
+      "title": "＜画像15 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52054.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-01T15:25:30.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "f7f64d96cc35",
       "title": "＜画像17 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
@@ -89,6 +106,24 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "55ffff6b3729",
+      "title": "ラグナロクオンライン24周年イベントや記念キャンペーンを開催へ",
+      "url": "https://news.dellows.jp/1323231/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-11-29T13:19:14.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1323231_1.jpg",
+      "scope": "series",
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     }
   ]
 }
