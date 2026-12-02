@@ -1,5 +1,21 @@
 [
  {
+  "id": "38912b0e812f",
+  "title": "『ラグナロク：アドベンチャーズ』延期されていた正式サービス開始日が12月9日に決定。事前登録特典もポリンジャージのレシピなど新たな特典が追加",
+  "url": "https://www.famitsu.com/article/202612/95845",
+  "host": "famitsu.com",
+  "source": "ファミ通",
+  "summary": "",
+  "publishedAt": "2026-12-02T06:50:00.000Z",
+  "image": "https://cimg.kgl-systems.io/camion/files/95845/thumbnail_zGCC.jpg?x=1280",
+  "scope": "ragad",
+  "categories": [
+   "release",
+   "campaign"
+  ],
+  "systems": []
+ },
+ {
   "id": "48df985b4467",
   "title": "『ラグナロクオンライン』シリーズのスマホ向けオートバトルRPG『ラグナロク：アドベンチャーズ』12月9日に正式サービス",
   "url": "https://news.nicovideo.jp/watch/nw20067685?news_ref",
@@ -38,9 +54,9 @@
   "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
   "url": "https://www.gamer.ne.jp/news/202612020015/",
   "host": "gamer.ne.jp",
-  "source": "千葉テレビ放送株式会社",
+  "source": "au Webポータル",
   "summary": "",
-  "publishedAt": "2026-12-02T04:56:33.000Z",
+  "publishedAt": "2026-12-02T04:56:32.000Z",
   "image": "",
   "scope": "ragad",
   "categories": [
@@ -90,6 +106,36 @@
   "summary": "",
   "publishedAt": "2026-12-02T03:36:56.000Z",
   "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1482234_1.jpg",
+  "scope": "ragad",
+  "categories": [
+   "release"
+  ],
+  "systems": []
+ },
+ {
+  "id": "4e7b45543723",
+  "title": "【ラグナロク：アドベンチャーズ】正式サービス開始日が決定！ | ガンホー・オンライン・エンターテイメント株式会社のプレスリリース",
+  "url": "https://prtimes.jp/main/html/rd/p/000002211.000025063.html",
+  "host": "prtimes.jp",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-02T03:36:56.000Z",
+  "image": "https://prcdn.freetls.fastly.net/release_image/25063/2211/25063-2211-31d3933fed6da7fe85834196b9ba0052-1917x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "scope": "ragad",
+  "categories": [
+   "release"
+  ],
+  "systems": []
+ },
+ {
+  "id": "91b14179f1d5",
+  "title": "【ラグナロク：アドベンチャーズ】正式サービス開始日が決定！",
+  "url": "https://animeanime.jp/release/prtimes/20261202/331316.html",
+  "host": "animeanime.jp",
+  "source": "アニメ！アニメ！",
+  "summary": "",
+  "publishedAt": "2026-12-02T03:36:56.000Z",
+  "image": "https://animeanime.jp/release/imgs/list/579819.jpg",
   "scope": "ragad",
   "categories": [
    "release"
