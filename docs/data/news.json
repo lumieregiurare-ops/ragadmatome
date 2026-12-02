@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:30:21.331Z",
+  "updatedAt": "2026-12-02T10:00:19.018Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -10,8 +10,8 @@
       "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612341946.jpg",
       "leadSource": "ｄメニューニュース",
       "publishedAt": "2026-12-02T07:55:00.000Z",
-      "sourceCount": 7,
-      "articleCount": 7,
+      "sourceCount": 8,
+      "articleCount": 8,
       "categories": [
         "release",
         "campaign"
@@ -48,6 +48,13 @@
           "url": "https://www.4gamer.net/games/033/G103301/20261202008/",
           "source": "4Gamer.net",
           "publishedAt": "2026-12-02T04:32:50.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『ラグナロク：アドベンチャーズ』正式サービス開始日が2026年12月9日（水）に決定！",
+          "url": "https://appmedia.jp/news/80619214",
+          "source": "AppMedia",
+          "publishedAt": "2026-12-02T03:53:37.000Z",
           "isPR": false
         },
         {
@@ -179,6 +186,24 @@
       "isNew": false
     },
     {
+      "id": "eff762ea14f1",
+      "title": "『ラグナロク：アドベンチャーズ』正式サービス開始日が2026年12月9日（水）に決定！",
+      "url": "https://appmedia.jp/news/80619214",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:53:37.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/main_result-8.webp",
+      "scope": "ragad",
+      "categories": [
+        "guide",
+        "release"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "a457c29b6426",
       "title": "ラグナロク：アドベンチャーズ、国内正式サービスを12月9日開始",
       "url": "https://news.dellows.jp/1482234/",
@@ -213,31 +238,13 @@
       "isNew": false
     },
     {
-      "id": "e2cc5fff0133",
-      "title": "【ラグナロクオンライン】アニバーサリー記念「163時間RAGホーダイ」開催！",
-      "url": "https://prtimes.jp/main/html/rd/p/000002209.000025063.html",
-      "host": "prtimes.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-01T15:45:12.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2209/25063-2209-79f70f7bba5c3eb6b2f6a8b0d6f09308-780x420.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "scope": "series",
-      "categories": [
-        "campaign",
-        "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "ad8f0aba5b78",
-      "title": "＜画像15 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
-      "url": "https://www.walkerplus.com/article/14387/image52054.html",
+      "id": "f7f64d96cc35",
+      "title": "＜画像17 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52056.html",
       "host": "walkerplus.com",
       "source": "ウォーカープラス",
       "summary": "",
-      "publishedAt": "2026-12-01T15:25:30.000Z",
+      "publishedAt": "2026-12-01T09:39:35.000Z",
       "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
       "scope": "series",
       "categories": [
@@ -245,17 +252,17 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": false
+      "isNew": true
     },
     {
-      "id": "93b56068546e",
-      "title": "ラグナロクオンライン、24周年記念で163時間RAGホーダイ開催",
-      "url": "https://news.dellows.jp/1452250/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
+      "id": "e2cc5fff0133",
+      "title": "【ラグナロクオンライン】アニバーサリー記念「163時間RAGホーダイ」開催！",
+      "url": "https://prtimes.jp/main/html/rd/p/000002209.000025063.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
       "summary": "",
-      "publishedAt": "2026-12-01T09:06:25.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1452250_1.jpg",
+      "publishedAt": "2026-12-01T02:12:12.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2209/25063-2209-79f70f7bba5c3eb6b2f6a8b0d6f09308-780x420.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "scope": "series",
       "categories": [
         "campaign",
