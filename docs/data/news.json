@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-02T04:00:18.929Z",
+  "updatedAt": "2026-12-02T04:30:18.793Z",
   "updateGapMin": 30,
-  "topics": [],
+  "topics": [
+    {
+      "id": "eff762ea14f1",
+      "title": "『ラグナロク：アドベンチャーズ』正式サービス開始日が2026年12月9日（水）に決定！",
+      "summary": "",
+      "url": "https://appmedia.jp/news/80619214",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/main_result-8.webp",
+      "leadSource": "AppMedia",
+      "publishedAt": "2026-12-02T03:53:37.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "guide",
+        "release"
+      ],
+      "keywords": [
+        "正式サービス",
+        "サービス",
+        "正式"
+      ],
+      "articles": [
+        {
+          "title": "ラグナロク：アドベンチャーズ、国内正式サービスを12月9日開始",
+          "url": "https://news.dellows.jp/1482234/",
+          "source": "Dellows News",
+          "publishedAt": "2026-12-02T03:36:56.000Z",
+          "isPR": false
+        }
+      ]
+    }
+  ],
   "items": [
     {
       "id": "eff762ea14f1",
@@ -16,6 +46,40 @@
       "categories": [
         "guide",
         "release"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "a457c29b6426",
+      "title": "ラグナロク：アドベンチャーズ、国内正式サービスを12月9日開始",
+      "url": "https://news.dellows.jp/1482234/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:36:56.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1482234_1.jpg",
+      "scope": "ragad",
+      "categories": [
+        "release"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "ad8f0aba5b78",
+      "title": "＜画像15 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52054.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-01T15:25:30.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
       ],
       "systems": [],
       "viaGoogle": false,
@@ -36,7 +100,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "93b56068546e",
