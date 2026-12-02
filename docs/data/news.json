@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:30:21.682Z",
+  "updatedAt": "2026-12-02T13:00:22.346Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -117,7 +117,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "aee36b5b5e85",
@@ -263,24 +263,6 @@
       "isNew": false
     },
     {
-      "id": "e2cc5fff0133",
-      "title": "【ラグナロクオンライン】アニバーサリー記念「163時間RAGホーダイ」開催！",
-      "url": "https://prtimes.jp/main/html/rd/p/000002209.000025063.html",
-      "host": "prtimes.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-01T15:45:12.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2209/25063-2209-79f70f7bba5c3eb6b2f6a8b0d6f09308-780x420.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "scope": "series",
-      "categories": [
-        "campaign",
-        "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "ad8f0aba5b78",
       "title": "＜画像15 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
       "url": "https://www.walkerplus.com/article/14387/image52054.html",
@@ -309,6 +291,24 @@
       "scope": "series",
       "categories": [
         "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "e2cc5fff0133",
+      "title": "【ラグナロクオンライン】アニバーサリー記念「163時間RAGホーダイ」開催！",
+      "url": "https://prtimes.jp/main/html/rd/p/000002209.000025063.html",
+      "host": "prtimes.jp",
+      "source": "PR TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-01T02:12:12.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2209/25063-2209-79f70f7bba5c3eb6b2f6a8b0d6f09308-780x420.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "scope": "series",
+      "categories": [
+        "campaign",
+        "event"
       ],
       "systems": [],
       "viaGoogle": false,
