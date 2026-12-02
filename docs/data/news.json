@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T05:00:20.386Z",
+  "updatedAt": "2026-12-02T05:30:24.661Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "0b71964ebf04",
-      "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
+      "id": "48df985b4467",
+      "title": "『ラグナロクオンライン』シリーズのスマホ向けオートバトルRPG『ラグナロク：アドベンチャーズ』12月9日に正式サービス",
       "summary": "",
-      "url": "https://www.gamer.ne.jp/news/202612020015/",
+      "url": "https://news.nicovideo.jp/watch/nw20067685?news_ref",
       "image": "https://www.4gamer.net/games/033/G103301/20261202008/SS/001.jpg",
-      "leadSource": "Gamer",
-      "publishedAt": "2026-12-02T04:44:00.000Z",
-      "sourceCount": 4,
-      "articleCount": 4,
+      "leadSource": "ニコニコニュース",
+      "publishedAt": "2026-12-02T05:03:25.000Z",
+      "sourceCount": 5,
+      "articleCount": 5,
       "categories": [
         "release",
         "guide"
@@ -19,9 +19,16 @@
       "keywords": [
         "サービス",
         "正式サービス",
-        "開始日"
+        "正式"
       ],
       "articles": [
+        {
+          "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
+          "url": "https://www.gamer.ne.jp/news/202612020015/",
+          "source": "Gamer",
+          "publishedAt": "2026-12-02T04:44:00.000Z",
+          "isPR": false
+        },
         {
           "title": "「ラグナロク：アドベンチャーズ」，新たな正式サービス開始日が12月9日に決定。手軽に遊べる「ラグナロクオンライン」シリーズのオートバトルRPG",
           "url": "https://www.4gamer.net/games/033/G103301/20261202008/",
@@ -48,6 +55,25 @@
   ],
   "items": [
     {
+      "id": "48df985b4467",
+      "title": "『ラグナロクオンライン』シリーズのスマホ向けオートバトルRPG『ラグナロク：アドベンチャーズ』12月9日に正式サービス",
+      "url": "https://news.nicovideo.jp/watch/nw20067685?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T05:03:25.000Z",
+      "image": "",
+      "scope": "ragad",
+      "categories": [
+        "release"
+      ],
+      "systems": [
+        "auto-battle"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "0b71964ebf04",
       "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
       "url": "https://www.gamer.ne.jp/news/202612020015/",
@@ -62,7 +88,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a5492a4641eb",
@@ -81,7 +107,7 @@
         "auto-battle"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "eff762ea14f1",
@@ -117,6 +143,23 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "ad8f0aba5b78",
+      "title": "＜画像15 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52054.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-01T15:25:30.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "f7f64d96cc35",
@@ -204,24 +247,6 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
-    },
-    {
-      "id": "55ffff6b3729",
-      "title": "ラグナロクオンライン24周年イベントや記念キャンペーンを開催へ",
-      "url": "https://news.dellows.jp/1323231/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-11-29T13:19:14.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1323231_1.jpg",
-      "scope": "series",
-      "categories": [
-        "campaign",
-        "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": true
     }
   ]
 }
