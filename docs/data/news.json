@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-02T05:30:24.661Z",
+  "updatedAt": "2026-12-02T06:00:26.996Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "48df985b4467",
-      "title": "『ラグナロクオンライン』シリーズのスマホ向けオートバトルRPG『ラグナロク：アドベンチャーズ』12月9日に正式サービス",
+      "id": "9223ed9731c5",
+      "title": "『ラグナロク：アドベンチャーズ』12月9日に正式サービス開始へ。『ラグナロクオンライン』シリーズのスマホ向けオートバトルRPG",
       "summary": "",
-      "url": "https://news.nicovideo.jp/watch/nw20067685?news_ref",
-      "image": "https://www.4gamer.net/games/033/G103301/20261202008/SS/001.jpg",
-      "leadSource": "ニコニコニュース",
-      "publishedAt": "2026-12-02T05:03:25.000Z",
+      "url": "https://news.denfaminicogamer.jp/news/261202q",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/main-4.jpg",
+      "leadSource": "電ファミニコゲーマー",
+      "publishedAt": "2026-12-02T05:02:00.000Z",
       "sourceCount": 5,
       "articleCount": 5,
       "categories": [
@@ -25,8 +25,8 @@
         {
           "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
           "url": "https://www.gamer.ne.jp/news/202612020015/",
-          "source": "Gamer",
-          "publishedAt": "2026-12-02T04:44:00.000Z",
+          "source": "千葉テレビ放送株式会社",
+          "publishedAt": "2026-12-02T04:56:33.000Z",
           "isPR": false
         },
         {
@@ -55,14 +55,14 @@
   ],
   "items": [
     {
-      "id": "48df985b4467",
-      "title": "『ラグナロクオンライン』シリーズのスマホ向けオートバトルRPG『ラグナロク：アドベンチャーズ』12月9日に正式サービス",
-      "url": "https://news.nicovideo.jp/watch/nw20067685?news_ref",
-      "host": "news.nicovideo.jp",
-      "source": "ニコニコニュース",
+      "id": "9223ed9731c5",
+      "title": "『ラグナロク：アドベンチャーズ』12月9日に正式サービス開始へ。『ラグナロクオンライン』シリーズのスマホ向けオートバトルRPG",
+      "url": "https://news.denfaminicogamer.jp/news/261202q",
+      "host": "news.denfaminicogamer.jp",
+      "source": "電ファミニコゲーマー",
       "summary": "",
-      "publishedAt": "2026-12-02T05:03:25.000Z",
-      "image": "",
+      "publishedAt": "2026-12-02T05:02:00.000Z",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/main-4.jpg",
       "scope": "ragad",
       "categories": [
         "release"
@@ -78,9 +78,9 @@
       "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
       "url": "https://www.gamer.ne.jp/news/202612020015/",
       "host": "gamer.ne.jp",
-      "source": "Gamer",
+      "source": "千葉テレビ放送株式会社",
       "summary": "",
-      "publishedAt": "2026-12-02T04:44:00.000Z",
+      "publishedAt": "2026-12-02T04:56:33.000Z",
       "image": "",
       "scope": "ragad",
       "categories": [
@@ -159,7 +159,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f7f64d96cc35",
@@ -247,6 +247,24 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "55ffff6b3729",
+      "title": "ラグナロクオンライン24周年イベントや記念キャンペーンを開催へ",
+      "url": "https://news.dellows.jp/1323231/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-11-29T13:19:14.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1323231_1.jpg",
+      "scope": "series",
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     }
   ]
 }
