@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:30:20.303Z",
+  "updatedAt": "2026-12-03T11:00:23.347Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -101,16 +101,34 @@
           "isPR": false
         },
         {
-          "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！ (全4枚)",
+          "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
           "url": "https://www.gamer.ne.jp/news/202612020015/",
-          "source": "Gamer",
-          "publishedAt": "2026-12-02T04:52:05.000Z",
+          "source": "au Webポータル",
+          "publishedAt": "2026-12-02T04:56:32.000Z",
           "isPR": false
         }
       ]
     }
   ],
   "items": [
+    {
+      "id": "5f3de7f3d730",
+      "title": "【ラグナロク：アドベンチャーズ】配信日と事前登録情報｜最新情報｜ラグアド",
+      "url": "https://appmedia.jp/newgame/80309845",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-03T10:26:59.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/08/main_result-35.webp",
+      "scope": "ragad",
+      "categories": [
+        "guide",
+        "release"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "18bf935da3ba",
       "title": "『ラグナロク：アドベンチャーズ』正式サービス開始日が12月9日に決定！ Amazonギフトカードが当たるキャンペーンも",
@@ -128,23 +146,6 @@
       "systems": [
         "card"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "71a757cf1042",
-      "title": "ノアのチューブコラボを含む、ラグナロク冬のイベント開催",
-      "url": "https://www.gamemeca.com/ja/mv.php?gid",
-      "host": "gamemeca.com",
-      "source": "게임메카",
-      "summary": "",
-      "publishedAt": "2026-12-03T02:01:51.000Z",
-      "image": "https://cdn.gamemeca.com/g17/images/common/meca_logo_sns.gif",
-      "scope": "series",
-      "categories": [
-        "event"
-      ],
-      "systems": [],
       "viaGoogle": false,
       "isNew": false
     },
@@ -277,12 +278,12 @@
     },
     {
       "id": "0b71964ebf04",
-      "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！ (全4枚)",
+      "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
       "url": "https://www.gamer.ne.jp/news/202612020015/",
       "host": "gamer.ne.jp",
-      "source": "Gamer",
+      "source": "au Webポータル",
       "summary": "",
-      "publishedAt": "2026-12-02T04:52:05.000Z",
+      "publishedAt": "2026-12-02T04:56:32.000Z",
       "image": "",
       "scope": "ragad",
       "categories": [
@@ -347,41 +348,6 @@
       "isNew": false
     },
     {
-      "id": "ad8f0aba5b78",
-      "title": "＜画像15 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
-      "url": "https://www.walkerplus.com/article/14387/image52054.html",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-01T15:25:30.000Z",
-      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "93b56068546e",
-      "title": "ラグナロクオンライン、24周年記念で163時間RAGホーダイ開催",
-      "url": "https://news.dellows.jp/1452250/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-01T09:06:25.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1452250_1.jpg",
-      "scope": "series",
-      "categories": [
-        "campaign",
-        "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "e2cc5fff0133",
       "title": "【ラグナロクオンライン】アニバーサリー記念「163時間RAGホーダイ」開催！",
       "url": "https://prtimes.jp/main/html/rd/p/000002209.000025063.html",
@@ -394,23 +360,6 @@
       "categories": [
         "campaign",
         "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "17dfeebc3b46",
-      "title": "コスプレ美女多数！「ラグナロク ファン感謝祭」レポ",
-      "url": "https://www.walkerplus.com/article/6341/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-11-30T17:29:36.000Z",
-      "image": "https://news.walkerplus.com/article/6341/15147_615.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
       ],
       "systems": [],
       "viaGoogle": false,
