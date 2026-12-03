@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:30:18.490Z",
+  "updatedAt": "2026-12-03T12:00:17.520Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -78,7 +78,7 @@
       "title": "『ラグナロク：アドベンチャーズ』の国内サービス開始は12月9日。事前登録と対応端末を確認",
       "summary": "",
       "url": "https://gamedrive.jp/news/1796193121",
-      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612341946.jpg",
+      "image": "https://gamedrive.jp/img/common/editorial/ragnarok-001-d0b27e806c482a25d3da6786.jpg",
       "leadSource": "ゲームドライブ",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "sourceCount": 4,
@@ -119,6 +119,24 @@
   ],
   "items": [
     {
+      "id": "5f3de7f3d730",
+      "title": "【ラグナロク：アドベンチャーズ】配信日と事前登録情報｜最新情報｜ラグアド",
+      "url": "https://appmedia.jp/newgame/80309845",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-03T10:26:59.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/08/main_result-35.webp",
+      "scope": "ragad",
+      "categories": [
+        "guide",
+        "release"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "18bf935da3ba",
       "title": "『ラグナロク：アドベンチャーズ』正式サービス開始日が12月9日に決定！ Amazonギフトカードが当たるキャンペーンも",
       "url": "https://www.appbank.net/2026/12/03/game/3187360.php",
@@ -153,7 +171,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "71a757cf1042",
@@ -170,7 +188,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "91b14179f1d5",
@@ -216,7 +234,7 @@
       "source": "ゲームドライブ",
       "summary": "",
       "publishedAt": "2026-12-02T08:00:00.000Z",
-      "image": "",
+      "image": "https://gamedrive.jp/img/common/editorial/ragnarok-001-d0b27e806c482a25d3da6786.jpg",
       "scope": "ragad",
       "categories": [
         "release",
@@ -278,7 +296,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b2920a721c9b",
@@ -421,7 +439,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f7f64d96cc35",
@@ -438,7 +456,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "93b56068546e",
@@ -456,7 +474,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17dfeebc3b46",
@@ -473,7 +491,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     }
   ]
 }
