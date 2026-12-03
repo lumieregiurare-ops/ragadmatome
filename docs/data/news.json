@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:00:19.359Z",
+  "updatedAt": "2026-12-03T07:30:18.355Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -97,7 +97,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "71a757cf1042",
@@ -222,7 +222,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b2920a721c9b",
@@ -337,9 +337,9 @@
       "title": "【ラグナロクオンライン】アニバーサリー記念「163時間RAGホーダイ」開催！",
       "url": "https://prtimes.jp/main/html/rd/p/000002209.000025063.html",
       "host": "prtimes.jp",
-      "source": "Excite エキサイト",
+      "source": "ニコニコニュース",
       "summary": "",
-      "publishedAt": "2026-12-01T15:40:00.000Z",
+      "publishedAt": "2026-12-01T15:45:12.000Z",
       "image": "https://prcdn.freetls.fastly.net/release_image/25063/2209/25063-2209-79f70f7bba5c3eb6b2f6a8b0d6f09308-780x420.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "scope": "series",
       "categories": [
@@ -382,7 +382,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17dfeebc3b46",
