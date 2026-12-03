@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:30:21.265Z",
+  "updatedAt": "2026-12-03T06:00:20.340Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -8,8 +8,8 @@
       "summary": "",
       "url": "https://animeanime.jp/release/prtimes/20261202/331316.html",
       "image": "https://animeanime.jp/release/imgs/list/579819.jpg",
-      "leadSource": "ニコニコニュース",
-      "publishedAt": "2026-12-02T16:45:30.000Z",
+      "leadSource": "Infoseek",
+      "publishedAt": "2026-12-02T15:40:02.000Z",
       "sourceCount": 9,
       "articleCount": 10,
       "categories": [
@@ -83,6 +83,23 @@
   ],
   "items": [
     {
+      "id": "0e4b59600a37",
+      "title": "『グラブル エンドレスラグナロク』初セールで35%オフ。ナルメアとシエテのスキンが新登場",
+      "url": "https://www.famitsu.com/article/202612/95976",
+      "host": "famitsu.com",
+      "source": "ファミ通",
+      "summary": "",
+      "publishedAt": "2026-12-03T05:37:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/95976/thumbnail_vcfk.jpg?x=1280",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "71a757cf1042",
       "title": "ノアのチューブコラボを含む、ラグナロク冬のイベント開催",
       "url": "https://www.gamemeca.com/ja/mv.php?gid",
@@ -104,9 +121,9 @@
       "title": "【ラグナロク：アドベンチャーズ】正式サービス開始日が決定！",
       "url": "https://animeanime.jp/release/prtimes/20261202/331316.html",
       "host": "animeanime.jp",
-      "source": "ニコニコニュース",
+      "source": "Infoseek",
       "summary": "",
-      "publishedAt": "2026-12-02T16:45:30.000Z",
+      "publishedAt": "2026-12-02T15:40:02.000Z",
       "image": "https://animeanime.jp/release/imgs/list/579819.jpg",
       "scope": "ragad",
       "categories": [
@@ -205,7 +222,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b2920a721c9b",
@@ -365,7 +382,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17dfeebc3b46",
