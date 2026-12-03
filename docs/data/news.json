@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:00:22.029Z",
+  "updatedAt": "2026-12-03T16:30:20.675Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -115,10 +115,10 @@
           "isPR": false
         },
         {
-          "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！ (全4枚)",
+          "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
           "url": "https://www.gamer.ne.jp/news/202612020015/",
-          "source": "Gamer",
-          "publishedAt": "2026-12-02T04:52:05.000Z",
+          "source": "au Webポータル",
+          "publishedAt": "2026-12-02T04:56:32.000Z",
           "isPR": false
         }
       ]
@@ -198,7 +198,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "71a757cf1042",
@@ -323,7 +323,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b2920a721c9b",
@@ -364,12 +364,12 @@
     },
     {
       "id": "0b71964ebf04",
-      "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！ (全4枚)",
+      "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
       "url": "https://www.gamer.ne.jp/news/202612020015/",
       "host": "gamer.ne.jp",
-      "source": "Gamer",
+      "source": "au Webポータル",
       "summary": "",
-      "publishedAt": "2026-12-02T04:52:05.000Z",
+      "publishedAt": "2026-12-02T04:56:32.000Z",
       "image": "",
       "scope": "ragad",
       "categories": [
@@ -483,7 +483,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "93b56068546e",
