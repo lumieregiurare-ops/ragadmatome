@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T14:00:24.923Z",
+  "updatedAt": "2026-12-03T14:30:23.366Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "18bf935da3ba",
-      "title": "『ラグナロク：アドベンチャーズ』正式サービス開始日が12月9日に決定！ Amazonギフトカードが当たるキャンペーンも",
+      "id": "bceef497a688",
+      "title": "『ラグナロク：アドベンチャーズ』正式サービスが12月9日開始！ Amazonギフトカード5,000円分が当たるキャンペーンも",
       "summary": "",
-      "url": "https://www.appbank.net/2026/12/03/game/3187360.php",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261202_125512_116_01.webp",
+      "url": "https://www.appbank.net/2026/12/03/game/3187404.php",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a234d166710-img001-image-001-d0b27e806c.webp",
       "leadSource": "AppBank",
-      "publishedAt": "2026-12-03T08:08:28.000Z",
+      "publishedAt": "2026-12-03T14:03:55.000Z",
       "sourceCount": 7,
-      "articleCount": 8,
+      "articleCount": 9,
       "categories": [
         "release",
         "campaign"
@@ -22,6 +22,13 @@
         "正式"
       ],
       "articles": [
+        {
+          "title": "『ラグナロク：アドベンチャーズ』正式サービス開始日が12月9日に決定！ Amazonギフトカードが当たるキャンペーンも",
+          "url": "https://www.appbank.net/2026/12/03/game/3187360.php",
+          "source": "AppBank",
+          "publishedAt": "2026-12-03T08:08:28.000Z",
+          "isPR": false
+        },
         {
           "title": "【ラグナロク：アドベンチャーズ】正式サービス開始日が決定！",
           "url": "https://animeanime.jp/release/prtimes/20261202/331316.html",
@@ -119,6 +126,26 @@
   ],
   "items": [
     {
+      "id": "bceef497a688",
+      "title": "『ラグナロク：アドベンチャーズ』正式サービスが12月9日開始！ Amazonギフトカード5,000円分が当たるキャンペーンも",
+      "url": "https://www.appbank.net/2026/12/03/game/3187404.php",
+      "host": "appbank.net",
+      "source": "AppBank",
+      "summary": "",
+      "publishedAt": "2026-12-03T14:03:55.000Z",
+      "image": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a234d166710-img001-image-001-d0b27e806c.webp",
+      "scope": "ragad",
+      "categories": [
+        "release",
+        "campaign"
+      ],
+      "systems": [
+        "card"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "5f3de7f3d730",
       "title": "【ラグナロク：アドベンチャーズ】配信日と事前登録情報｜最新情報｜ラグアド",
       "url": "https://appmedia.jp/newgame/80309845",
@@ -171,7 +198,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "71a757cf1042",
@@ -296,7 +323,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b2920a721c9b",
@@ -456,7 +483,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "93b56068546e",
