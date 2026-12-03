@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:30:20.675Z",
+  "updatedAt": "2026-12-03T17:00:23.017Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -115,10 +115,10 @@
           "isPR": false
         },
         {
-          "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
+          "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！ (全4枚)",
           "url": "https://www.gamer.ne.jp/news/202612020015/",
-          "source": "au Webポータル",
-          "publishedAt": "2026-12-02T04:56:32.000Z",
+          "source": "Gamer",
+          "publishedAt": "2026-12-02T04:52:05.000Z",
           "isPR": false
         }
       ]
@@ -364,12 +364,12 @@
     },
     {
       "id": "0b71964ebf04",
-      "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！",
+      "title": "延期となっていた「ラグナロク:アドベンチャーズ」の国内サービス開始日が12月9日に決定！ (全4枚)",
       "url": "https://www.gamer.ne.jp/news/202612020015/",
       "host": "gamer.ne.jp",
-      "source": "au Webポータル",
+      "source": "Gamer",
       "summary": "",
-      "publishedAt": "2026-12-02T04:56:32.000Z",
+      "publishedAt": "2026-12-02T04:52:05.000Z",
       "image": "",
       "scope": "ragad",
       "categories": [
@@ -480,24 +480,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "93b56068546e",
-      "title": "ラグナロクオンライン、24周年記念で163時間RAGホーダイ開催",
-      "url": "https://news.dellows.jp/1452250/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-01T09:06:25.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1452250_1.jpg",
-      "scope": "series",
-      "categories": [
-        "campaign",
-        "event"
       ],
       "systems": [],
       "viaGoogle": false,
