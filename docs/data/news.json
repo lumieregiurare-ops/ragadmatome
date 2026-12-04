@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:56:12.060Z",
+  "updatedAt": "2026-12-04T23:30:17.407Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -155,6 +155,24 @@
   ],
   "items": [
     {
+      "id": "67e731b07950",
+      "title": "【ラグナロク：ニューワールド】配信日と事前登録情報｜最新情報｜ラグニュー",
+      "url": "https://appmedia.jp/newgame/80560939",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-04T09:14:36.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/main_result-43.webp",
+      "scope": "series",
+      "categories": [
+        "guide",
+        "release"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "f06f376afc2b",
       "title": "『ラグナロク：ニューワールド』にて第1回CBT「再結集」の参加者募集が開始！",
       "url": "https://gamewith.jp/gamedb/19147/articles/66793",
@@ -231,40 +249,6 @@
       "summary": "",
       "publishedAt": "2026-12-04T04:06:00.000Z",
       "image": "",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "76f5f752030c",
-      "title": "ラグナロク：ニューワールド、第1回CBTの参加者募集開始",
-      "url": "https://news.dellows.jp/1524604/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-04T03:09:10.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1524604_1.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "17dfeebc3b46",
-      "title": "コスプレ美女多数！「ラグナロク ファン感謝祭」レポ",
-      "url": "https://www.walkerplus.com/article/6341/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-04T00:57:43.000Z",
-      "image": "https://news.walkerplus.com/article/6341/15147_615.jpg",
       "scope": "series",
       "categories": [
         "news"
