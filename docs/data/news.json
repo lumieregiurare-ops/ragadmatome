@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:00:19.865Z",
+  "updatedAt": "2026-12-04T20:30:19.368Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -11,7 +11,7 @@
       "leadSource": "AppBank",
       "publishedAt": "2026-12-03T14:03:55.000Z",
       "sourceCount": 7,
-      "articleCount": 8,
+      "articleCount": 9,
       "categories": [
         "release",
         "campaign"
@@ -34,6 +34,13 @@
           "url": "https://animeanime.jp/release/prtimes/20261202/331316.html",
           "source": "Infoseek",
           "publishedAt": "2026-12-02T15:40:02.000Z",
+          "isPR": false
+        },
+        {
+          "title": "画像3/4＞【ラグナロク：アドベンチャーズ】正式サービス開始日が12月9日に決定！ カウントダウンCPも開催",
+          "url": "https://dengekionline.com/article/images/202612/95838/949293",
+          "source": "電撃オンライン",
+          "publishedAt": "2026-12-02T06:03:00.000Z",
           "isPR": false
         },
         {
@@ -148,6 +155,24 @@
   ],
   "items": [
     {
+      "id": "67e731b07950",
+      "title": "【ラグナロク：ニューワールド】配信日と事前登録情報｜最新情報｜ラグニュー",
+      "url": "https://appmedia.jp/newgame/80560939",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-04T09:14:36.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/main_result-43.webp",
+      "scope": "series",
+      "categories": [
+        "guide",
+        "release"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "f06f376afc2b",
       "title": "『ラグナロク：ニューワールド』にて第1回CBT「再結集」の参加者募集が開始！",
       "url": "https://gamewith.jp/gamedb/19147/articles/66793",
@@ -231,6 +256,23 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "76f5f752030c",
+      "title": "ラグナロク：ニューワールド、第1回CBTの参加者募集開始",
+      "url": "https://news.dellows.jp/1524604/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:09:10.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1524604_1.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "17dfeebc3b46",
@@ -467,6 +509,24 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "edacd26c839e",
+      "title": "画像3/4＞【ラグナロク：アドベンチャーズ】正式サービス開始日が12月9日に決定！ カウントダウンCPも開催",
+      "url": "https://dengekionline.com/article/images/202612/95838/949293",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
+      "summary": "",
+      "publishedAt": "2026-12-02T06:03:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/dengeki/95838/a3646d88b8a1b3daa4e8cfbf09540a41f.jpg?x=1280",
+      "scope": "ragad",
+      "categories": [
+        "release",
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "b2920a721c9b",
