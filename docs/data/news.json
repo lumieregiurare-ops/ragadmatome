@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:00:19.274Z",
+  "updatedAt": "2026-12-05T08:30:17.968Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -10,8 +10,8 @@
       "image": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a234d166710-img001-image-001-d0b27e806c.webp",
       "leadSource": "AppBank",
       "publishedAt": "2026-12-03T14:03:55.000Z",
-      "sourceCount": 3,
-      "articleCount": 4,
+      "sourceCount": 2,
+      "articleCount": 3,
       "categories": [
         "release",
         "campaign"
@@ -35,13 +35,6 @@
           "source": "Infoseek",
           "publishedAt": "2026-12-02T15:40:02.000Z",
           "isPR": false
-        },
-        {
-          "title": "「ラグナロク：アドベンチャーズ」が12月9日から正式サービス開始！カウントダウンキャンペーンや事前登録特典の追加も",
-          "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612341946",
-          "source": "ｄメニューニュース",
-          "publishedAt": "2026-12-02T08:06:51.000Z",
-          "isPR": false
         }
       ]
     }
@@ -62,7 +55,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "67e731b07950",
@@ -322,43 +315,6 @@
       "scope": "ragad",
       "categories": [
         "guide"
-      ],
-      "systems": [
-        "auto-battle"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "aee36b5b5e85",
-      "title": "「ラグナロク：アドベンチャーズ」が12月9日から正式サービス開始！カウントダウンキャンペーンや事前登録特典の追加も",
-      "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612341946",
-      "host": "topics.smt.docomo.ne.jp",
-      "source": "ｄメニューニュース",
-      "summary": "",
-      "publishedAt": "2026-12-02T08:06:51.000Z",
-      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612341946.jpg",
-      "scope": "ragad",
-      "categories": [
-        "release",
-        "campaign"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "94fddf23ff83",
-      "title": "『ラグナロク：アドベンチャーズ』12月9日配信決定！延期経てスマホ向けオートバトルRPGがついに登場",
-      "url": "https://gogotsu.com/archives/75818",
-      "host": "gogotsu.com",
-      "source": "ゴゴ通信",
-      "summary": "",
-      "publishedAt": "2026-12-02T08:03:00.000Z",
-      "image": "https://gogotsu.com/wp-content/uploads/2026/12/kt-ai-news-75818-20261202080346.jpg",
-      "scope": "ragad",
-      "categories": [
-        "release"
       ],
       "systems": [
         "auto-battle"
