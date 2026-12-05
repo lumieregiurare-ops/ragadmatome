@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:30:21.301Z",
+  "updatedAt": "2026-12-05T08:00:19.274Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -10,8 +10,8 @@
       "image": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a234d166710-img001-image-001-d0b27e806c.webp",
       "leadSource": "AppBank",
       "publishedAt": "2026-12-03T14:03:55.000Z",
-      "sourceCount": 2,
-      "articleCount": 3,
+      "sourceCount": 3,
+      "articleCount": 4,
       "categories": [
         "release",
         "campaign"
@@ -35,68 +35,35 @@
           "source": "Infoseek",
           "publishedAt": "2026-12-02T15:40:02.000Z",
           "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "12df26389353",
-      "title": "ラグナロク：アドベンチャーズの配信日と事前登録情報",
-      "summary": "",
-      "url": "https://gamewith.jp/gamedb/18047",
-      "image": "https://img.gamewith.jp/gamedb/games/eyecatches/c4c5436e8b9db61cafffb65d5b3ff37b.jpg",
-      "leadSource": "GameWith",
-      "publishedAt": "2026-12-02T09:33:39.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "guide",
-        "release"
-      ],
-      "keywords": [
-        "事前登録",
-        "配信日",
-        "事前登録情報"
-      ],
-      "articles": [
-        {
-          "title": "【ラグナロク：アドベンチャーズ】配信日と事前登録情報｜最新情報｜ラグアド",
-          "url": "https://appmedia.jp/newgame/80309845",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-02T08:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "5230c161d45b",
-      "title": "『ラグナロク：アドベンチャーズ』の国内サービス開始は12月9日。事前登録と対応端末を確認",
-      "summary": "",
-      "url": "https://gamedrive.jp/news/1796193121",
-      "image": "https://gamedrive.jp/img/common/editorial/ragnarok-001-d0b27e806c482a25d3da6786.jpg",
-      "leadSource": "ゲームドライブ",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "release",
-        "campaign"
-      ],
-      "keywords": [
-        "事前登録",
-        "サービス"
-      ],
-      "articles": [
+        },
         {
           "title": "「ラグナロク：アドベンチャーズ」が12月9日から正式サービス開始！カウントダウンキャンペーンや事前登録特典の追加も",
           "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612341946",
           "source": "ｄメニューニュース",
-          "publishedAt": "2026-12-02T07:55:00.000Z",
+          "publishedAt": "2026-12-02T08:06:51.000Z",
           "isPR": false
         }
       ]
     }
   ],
   "items": [
+    {
+      "id": "f7f64d96cc35",
+      "title": "＜画像17 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52056.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-04T20:34:07.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "67e731b07950",
       "title": "【ラグナロク：ニューワールド】配信日と事前登録情報｜最新情報｜ラグニュー",
@@ -363,6 +330,24 @@
       "isNew": false
     },
     {
+      "id": "aee36b5b5e85",
+      "title": "「ラグナロク：アドベンチャーズ」が12月9日から正式サービス開始！カウントダウンキャンペーンや事前登録特典の追加も",
+      "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612341946",
+      "host": "topics.smt.docomo.ne.jp",
+      "source": "ｄメニューニュース",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:06:51.000Z",
+      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612341946.jpg",
+      "scope": "ragad",
+      "categories": [
+        "release",
+        "campaign"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
       "id": "94fddf23ff83",
       "title": "『ラグナロク：アドベンチャーズ』12月9日配信決定！延期経てスマホ向けオートバトルRPGがついに登場",
       "url": "https://gogotsu.com/archives/75818",
@@ -378,60 +363,6 @@
       "systems": [
         "auto-battle"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "5f3de7f3d730",
-      "title": "【ラグナロク：アドベンチャーズ】配信日と事前登録情報｜最新情報｜ラグアド",
-      "url": "https://appmedia.jp/newgame/80309845",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/08/main_result-35.webp",
-      "scope": "ragad",
-      "categories": [
-        "guide",
-        "release"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "5230c161d45b",
-      "title": "『ラグナロク：アドベンチャーズ』の国内サービス開始は12月9日。事前登録と対応端末を確認",
-      "url": "https://gamedrive.jp/news/1796193121",
-      "host": "gamedrive.jp",
-      "source": "ゲームドライブ",
-      "summary": "",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "image": "https://gamedrive.jp/img/common/editorial/ragnarok-001-d0b27e806c482a25d3da6786.jpg",
-      "scope": "ragad",
-      "categories": [
-        "release",
-        "campaign"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "aee36b5b5e85",
-      "title": "「ラグナロク：アドベンチャーズ」が12月9日から正式サービス開始！カウントダウンキャンペーンや事前登録特典の追加も",
-      "url": "https://topics.smt.docomo.ne.jp/article/funglr_games/trend/funglr_games-202612341946",
-      "host": "topics.smt.docomo.ne.jp",
-      "source": "ｄメニューニュース",
-      "summary": "",
-      "publishedAt": "2026-12-02T07:55:00.000Z",
-      "image": "https://img.topics.smt.news.goo.ne.jp/picture/funglr_games/m_funglr_games-202612341946.jpg",
-      "scope": "ragad",
-      "categories": [
-        "release",
-        "campaign"
-      ],
-      "systems": [],
       "viaGoogle": false,
       "isNew": false
     }
