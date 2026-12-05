@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:30:17.689Z",
+  "updatedAt": "2026-12-05T04:00:19.300Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -10,8 +10,8 @@
       "image": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a234d166710-img001-image-001-d0b27e806c.webp",
       "leadSource": "AppBank",
       "publishedAt": "2026-12-03T14:03:55.000Z",
-      "sourceCount": 7,
-      "articleCount": 9,
+      "sourceCount": 5,
+      "articleCount": 7,
       "categories": [
         "release",
         "campaign"
@@ -62,20 +62,6 @@
           "url": "https://www.4gamer.net/games/033/G103301/20261202008/",
           "source": "4Gamer.net",
           "publishedAt": "2026-12-02T04:32:50.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『ラグナロク：アドベンチャーズ』正式サービス開始日が2026年12月9日（水）に決定！",
-          "url": "https://appmedia.jp/news/80619214",
-          "source": "AppMedia",
-          "publishedAt": "2026-12-02T03:53:37.000Z",
-          "isPR": false
-        },
-        {
-          "title": "ラグナロク：アドベンチャーズ、国内正式サービスを12月9日開始",
-          "url": "https://news.dellows.jp/1482234/",
-          "source": "Dellows News",
-          "publishedAt": "2026-12-02T03:36:56.000Z",
           "isPR": false
         }
       ]
@@ -169,7 +155,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "67e731b07950",
@@ -187,7 +173,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f06f376afc2b",
@@ -598,41 +584,6 @@
       "systems": [
         "auto-battle"
       ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "eff762ea14f1",
-      "title": "『ラグナロク：アドベンチャーズ』正式サービス開始日が2026年12月9日（水）に決定！",
-      "url": "https://appmedia.jp/news/80619214",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-02T03:53:37.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/12/main_result-8.webp",
-      "scope": "ragad",
-      "categories": [
-        "guide",
-        "release"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a457c29b6426",
-      "title": "ラグナロク：アドベンチャーズ、国内正式サービスを12月9日開始",
-      "url": "https://news.dellows.jp/1482234/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-02T03:36:56.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1482234_1.jpg",
-      "scope": "ragad",
-      "categories": [
-        "release"
-      ],
-      "systems": [],
       "viaGoogle": false,
       "isNew": false
     }
