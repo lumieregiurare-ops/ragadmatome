@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-06T20:30:18.139Z",
+  "updatedAt": "2026-12-06T21:00:23.166Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
+    {
+      "id": "66a6b6dbefb2",
+      "title": "ラグナロクオンライン、コスたまHairCollectionXIIを11月4日より販売へ",
+      "url": "https://news.dellows.jp/1020170/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-06T12:09:01.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1020170_1.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "ea4e57281cc3",
       "title": "『ラグナロク：ニューワールド』第1回CBT「再結集」の参加者募集が開始！ 12月16日から1,000名規模で実施",
