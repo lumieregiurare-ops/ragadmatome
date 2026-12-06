@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:00:21.557Z",
+  "updatedAt": "2026-12-06T02:30:17.294Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -209,23 +209,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "71a757cf1042",
-      "title": "ノアのチューブコラボを含む、ラグナロク冬のイベント開催",
-      "url": "https://www.gamemeca.com/ja/mv.php?gid",
-      "host": "gamemeca.com",
-      "source": "게임메카",
-      "summary": "",
-      "publishedAt": "2026-12-03T02:01:51.000Z",
-      "image": "https://cdn.gamemeca.com/g17/images/common/meca_logo_sns.gif",
-      "scope": "series",
-      "categories": [
-        "event"
       ],
       "systems": [],
       "viaGoogle": false,
