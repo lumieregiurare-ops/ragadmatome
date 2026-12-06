@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:00:20.607Z",
+  "updatedAt": "2026-12-06T14:30:21.094Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -171,26 +171,6 @@
         "news"
       ],
       "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "bceef497a688",
-      "title": "『ラグナロク：アドベンチャーズ』正式サービスが12月9日開始！ Amazonギフトカード5,000円分が当たるキャンペーンも",
-      "url": "https://www.appbank.net/2026/12/03/game/3187404.php",
-      "host": "appbank.net",
-      "source": "AppBank",
-      "summary": "",
-      "publishedAt": "2026-12-03T14:03:55.000Z",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a234d166710-img001-image-001-d0b27e806c.webp",
-      "scope": "ragad",
-      "categories": [
-        "release",
-        "campaign"
-      ],
-      "systems": [
-        "card"
-      ],
       "viaGoogle": false,
       "isNew": false
     }
