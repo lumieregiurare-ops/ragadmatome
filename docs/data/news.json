@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-07T04:00:22.848Z",
+  "updatedAt": "2026-12-07T04:30:19.996Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
     {
-      "id": "66a6b6dbefb2",
-      "title": "ラグナロクオンライン、コスたまHairCollectionXIIを11月4日より販売へ",
-      "url": "https://news.dellows.jp/1020170/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
+      "id": "17dfeebc3b46",
+      "title": "コスプレ美女多数！「ラグナロク ファン感謝祭」レポ",
+      "url": "https://www.walkerplus.com/article/6341/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
       "summary": "",
-      "publishedAt": "2026-12-06T12:09:01.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1020170_1.jpg",
+      "publishedAt": "2026-12-06T17:32:01.000Z",
+      "image": "https://news.walkerplus.com/article/6341/15147_615.jpg",
       "scope": "series",
       "categories": [
         "news"
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "ea4e57281cc3",
@@ -135,40 +135,6 @@
       "scope": "series",
       "categories": [
         "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "e815daebf567",
-      "title": "ラグナロク：ニューワールド｜ゲーム情報・配信・発売日・対応機種・ニュース",
-      "url": "https://www.gamer.ne.jp/game/1000065220/",
-      "host": "gamer.ne.jp",
-      "source": "Gamer",
-      "summary": "",
-      "publishedAt": "2026-12-04T04:06:00.000Z",
-      "image": "",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "1e89588edce3",
-      "title": "「ラグナロク：ニューワールド」第1回クローズドベータテスト「再結集」の実施が決定！参加者募集もスタート",
-      "url": "https://www.gamer.ne.jp/news/202612040024/",
-      "host": "gamer.ne.jp",
-      "source": "Gamer",
-      "summary": "",
-      "publishedAt": "2026-12-04T04:06:00.000Z",
-      "image": "",
-      "scope": "series",
-      "categories": [
-        "news"
       ],
       "systems": [],
       "viaGoogle": false,
