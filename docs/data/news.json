@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:00:19.868Z",
+  "updatedAt": "2026-12-07T12:30:19.323Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -37,7 +37,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "42e8faf04e80",
@@ -54,7 +54,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ea4e57281cc3",
@@ -82,23 +82,6 @@
       "summary": "",
       "publishedAt": "2026-12-04T20:34:07.000Z",
       "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "d6180d5aff05",
-      "title": "【ラグナロク：ニューワールド】第1回クローズドベータテスト「再結集」の実施を決定！参加者大募集！",
-      "url": "https://prtimes.jp/main/html/rd/p/000002212.000025063.html",
-      "host": "prtimes.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-04T12:30:20.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2212/25063-2212-2520e8db78b8e3f0580df0b473322f23-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "scope": "series",
       "categories": [
         "news"
