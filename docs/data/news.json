@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:00:18.658Z",
+  "updatedAt": "2026-12-07T03:30:21.118Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -166,23 +166,6 @@
       "summary": "",
       "publishedAt": "2026-12-04T04:06:00.000Z",
       "image": "",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "76f5f752030c",
-      "title": "ラグナロク：ニューワールド、第1回CBTの参加者募集開始",
-      "url": "https://news.dellows.jp/1524604/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-04T03:09:10.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1524604_1.jpg",
       "scope": "series",
       "categories": [
         "news"
