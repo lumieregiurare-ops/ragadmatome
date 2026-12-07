@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:30:18.878Z",
+  "updatedAt": "2026-12-07T19:00:32.969Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -54,7 +54,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ea4e57281cc3",
