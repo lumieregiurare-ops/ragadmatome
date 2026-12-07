@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:00:20.781Z",
+  "updatedAt": "2026-12-07T08:30:24.148Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -18,7 +18,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ea4e57281cc3",
@@ -84,23 +84,6 @@
       "categories": [
         "guide",
         "release"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "f06f376afc2b",
-      "title": "『ラグナロク：ニューワールド』にて第1回CBT「再結集」の参加者募集が開始！",
-      "url": "https://gamewith.jp/gamedb/19147/articles/66793",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-04T08:29:02.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/19147/rectangle/66793.png?t=1796372958",
-      "scope": "series",
-      "categories": [
-        "guide"
       ],
       "systems": [],
       "viaGoogle": false,
