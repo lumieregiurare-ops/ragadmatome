@@ -1,5 +1,20 @@
 [
  {
+  "id": "d6180d5aff05",
+  "title": "【ラグナロク：ニューワールド】第1回クローズドベータテスト「再結集」の実施を決定！参加者大募集！",
+  "url": "https://prtimes.jp/main/html/rd/p/000002212.000025063.html",
+  "host": "prtimes.jp",
+  "source": "ニコニコニュース",
+  "summary": "",
+  "publishedAt": "2026-12-04T12:30:20.000Z",
+  "image": "https://prcdn.freetls.fastly.net/release_image/25063/2212/25063-2212-2520e8db78b8e3f0580df0b473322f23-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "scope": "series",
+  "categories": [
+   "news"
+  ],
+  "systems": []
+ },
+ {
   "id": "67e731b07950",
   "title": "【ラグナロク：ニューワールド】配信日と事前登録情報｜最新情報｜ラグニュー",
   "url": "https://appmedia.jp/newgame/80560939",
@@ -39,21 +54,6 @@
   "summary": "",
   "publishedAt": "2026-12-04T06:29:56.000Z",
   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482718-header.jpg",
-  "scope": "series",
-  "categories": [
-   "news"
-  ],
-  "systems": []
- },
- {
-  "id": "d6180d5aff05",
-  "title": "【ラグナロク：ニューワールド】第1回クローズドベータテスト「再結集」の実施を決定！参加者大募集！",
-  "url": "https://prtimes.jp/main/html/rd/p/000002212.000025063.html",
-  "host": "prtimes.jp",
-  "source": "Infoseek",
-  "summary": "",
-  "publishedAt": "2026-12-04T05:15:25.000Z",
-  "image": "https://prcdn.freetls.fastly.net/release_image/25063/2212/25063-2212-2520e8db78b8e3f0580df0b473322f23-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "scope": "series",
   "categories": [
    "news"
