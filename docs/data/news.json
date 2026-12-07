@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:30:21.116Z",
+  "updatedAt": "2026-12-07T17:00:19.116Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -38,6 +38,40 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "42e8faf04e80",
+      "title": "＜画像11 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52050.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-06T17:15:57.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "66a6b6dbefb2",
+      "title": "ラグナロクオンライン、コスたまHairCollectionXIIを11月4日より販売へ",
+      "url": "https://news.dellows.jp/1020170/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-06T12:09:01.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1020170_1.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "ea4e57281cc3",
