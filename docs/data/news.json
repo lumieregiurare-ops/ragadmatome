@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:00:22.240Z",
+  "updatedAt": "2026-12-07T06:30:19.651Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -84,23 +84,6 @@
       "scope": "series",
       "categories": [
         "guide"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "898328158393",
-      "title": "『ラグナロク：ニューワールド』第1回CBT参加者募集開始。『ラグナロクオンライン』がオープンワールドになって進化した“集大成”をひと足お先に遊べる",
-      "url": "https://automaton-media.com/articles/newsjp/20261204-482718/",
-      "host": "automaton-media.com",
-      "source": "AUTOMATON",
-      "summary": "",
-      "publishedAt": "2026-12-04T06:29:56.000Z",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482718-header.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
       ],
       "systems": [],
       "viaGoogle": false,
