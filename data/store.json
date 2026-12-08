@@ -1,15 +1,15 @@
 {
   "current": {
     "name": "ラグナロク：アドベンチャーズ",
-    "version": "1.0.12",
-    "versionDate": "2026-12-09T08:00:00Z",
-    "releaseDate": "2026-12-09T08:00:00Z",
+    "version": "1.0.13",
+    "versionDate": "2026-12-08T08:00:00Z",
+    "releaseDate": "2026-12-08T08:00:00Z",
     "rating": 0,
     "ratingCount": 0,
-    "size": 2795,
+    "size": 2804,
     "minOs": "17.0",
     "notes": "軽微な不具合を修正",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/bb/33/27bb336b-b15f-d635-3e8e-b8e6b1aa1f3b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/64/b6/0a64b6f3-7e33-2d94-be78-ff064a4e2622/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
     "screenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/f7/e5/32f7e561-20bf-ef3a-9a23-b4ce13b59bcf/_U30b9_U30c8_U30a2_U753b_U50cf01_1290_U00d72796.jpg.png/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/1a/ca/171aca60-db4f-d799-ca9e-0bced2040e51/_U30b9_U30c8_U30a2_U753b_U50cf02_1290_U00d72796.jpg.png/320x480bb.jpg",
@@ -20,7 +20,7 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/e4/48/7be4482d-4c32-4efb-6824-dfd17844a882/_U30b9_U30c8_U30a2_U753b_U50cf07_1290_U00d72796.jpg.png/320x480bb.jpg"
     ],
     "advisory": "12+",
-    "checkedAt": "2026-12-08T09:30:19.971Z"
+    "checkedAt": "2026-12-08T10:00:19.659Z"
   },
   "history": [
     {
