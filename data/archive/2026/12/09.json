@@ -1,5 +1,39 @@
 [
  {
+  "id": "7f375a376149",
+  "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
+  "url": "https://www.4gamer.net/games/033/G103301/20261209029/",
+  "host": "4gamer.net",
+  "source": "4Gamer.net",
+  "summary": "",
+  "publishedAt": "2026-12-09T08:43:04.000Z",
+  "image": "https://www.4gamer.net/games/033/G103301/20261209029/SS/001.jpg",
+  "scope": "ragad",
+  "categories": [
+   "news"
+  ],
+  "systems": [
+   "auto-battle"
+  ]
+ },
+ {
+  "id": "b609dd0f1360",
+  "title": "延期されていた「ラグナロク：アドベンチャーズ」正式サービスがついに開始 手軽さも重視した「RO」シリーズのオートバトルRPG",
+  "url": "https://game.watch.impress.co.jp/docs/news/2163337.html",
+  "host": "game.watch.impress.co.jp",
+  "source": "GAME Watch",
+  "summary": "",
+  "publishedAt": "2026-12-09T08:40:41.000Z",
+  "image": "",
+  "scope": "ragad",
+  "categories": [
+   "release"
+  ],
+  "systems": [
+   "auto-battle"
+  ]
+ },
+ {
   "id": "b87a4ece714d",
   "title": "『ラグナロク：アドベンチャーズ』が12月9日に正式サービス開始！ 全員もらえる報酬とギフトカード企画も",
   "url": "https://www.appbank.net/2026/12/09/game/3196367.php",
@@ -61,6 +95,23 @@
   "summary": "",
   "publishedAt": "2026-12-09T06:52:34.000Z",
   "image": "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2FUY2434YZPRNCNEUCL6DQ5OUMTM?auth=c9d96ed34d4dc9077abe5f8e55dc9c24ddeeb13212c73cf8c26f52e97806fab4&quality=50&smart=true&width=1200&height=675",
+  "scope": "ragad",
+  "categories": [
+   "release"
+  ],
+  "systems": [
+   "auto-battle"
+  ]
+ },
+ {
+  "id": "1a85b4f533c0",
+  "title": "ガンホー、スマートフォン向けかんたんオートバトルRPG『ラグナロク:アドベンチャーズ』の国内正式サービスを開始",
+  "url": "https://gamebiz.jp/news/436560",
+  "host": "gamebiz.jp",
+  "source": "gamebiz【ゲームビズ】",
+  "summary": "",
+  "publishedAt": "2026-12-09T06:51:00.000Z",
+  "image": "https://i3.gamebiz.jp/media/f6153d88-9d57-445b-a70d-c00a9c0bb395.jpg",
   "scope": "ragad",
   "categories": [
    "release"
