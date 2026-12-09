@@ -1,34 +1,27 @@
 {
-  "updatedAt": "2026-12-09T09:30:20.580Z",
+  "updatedAt": "2026-12-09T10:00:22.141Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "5bbb23a3ac84",
-      "title": "Page 2 / スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
+      "id": "7f375a376149",
+      "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
       "summary": "",
-      "url": "https://www.4gamer.net/games/033/G103301/20261209029/index_2.html",
+      "url": "https://www.4gamer.net/games/033/G103301/20261209029/",
       "image": "https://www.4gamer.net/games/033/G103301/20261209029/SS/001.jpg",
       "leadSource": "4Gamer.net",
       "publishedAt": "2026-12-09T08:43:04.000Z",
       "sourceCount": 6,
-      "articleCount": 7,
+      "articleCount": 6,
       "categories": [
         "news",
         "release"
       ],
       "keywords": [
         "サービス",
-        "オートバトル",
-        "正式サービス"
+        "正式サービス",
+        "オートバトル"
       ],
       "articles": [
-        {
-          "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
-          "url": "https://www.4gamer.net/games/033/G103301/20261209029/",
-          "source": "4Gamer.net",
-          "publishedAt": "2026-12-09T08:43:04.000Z",
-          "isPR": false
-        },
         {
           "title": "延期されていた「ラグナロク：アドベンチャーズ」正式サービスがついに開始 手軽さも重視した「RO」シリーズのオートバトルRPG",
           "url": "https://game.watch.impress.co.jp/docs/news/2163337.html",
@@ -68,25 +61,6 @@
     }
   ],
   "items": [
-    {
-      "id": "5bbb23a3ac84",
-      "title": "Page 2 / スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
-      "url": "https://www.4gamer.net/games/033/G103301/20261209029/index_2.html",
-      "host": "4gamer.net",
-      "source": "4Gamer.net",
-      "summary": "",
-      "publishedAt": "2026-12-09T08:43:04.000Z",
-      "image": "https://www.4gamer.net/games/033/G103301/20261209029/SS/001.jpg",
-      "scope": "ragad",
-      "categories": [
-        "news"
-      ],
-      "systems": [
-        "auto-battle"
-      ],
-      "viaGoogle": false,
-      "isNew": true
-    },
     {
       "id": "7f375a376149",
       "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
@@ -217,7 +191,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "345b3d88fb6e",
