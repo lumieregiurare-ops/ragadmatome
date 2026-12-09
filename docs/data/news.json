@@ -1,8 +1,28 @@
 {
-  "updatedAt": "2026-12-09T07:00:21.149Z",
+  "updatedAt": "2026-12-09T07:30:21.402Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
+    {
+      "id": "83e5a31fabbd",
+      "title": "かんたんオートバトルRPG『ラグナロク：アドベンチャーズ』日本国内正式サービス本日開始！",
+      "url": "https://appmedia.jp/news/80642809",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-09T07:09:51.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/12/main_result-51.webp",
+      "scope": "ragad",
+      "categories": [
+        "guide",
+        "release"
+      ],
+      "systems": [
+        "auto-battle"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "345b3d88fb6e",
       "title": "基本プレイ無料『ラグナロク：アドベンチャーズ』試遊感想。戦闘も育成もかなり“楽”、成長を眺める楽しさに浸る放置RPG",
