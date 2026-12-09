@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:00:21.468Z",
+  "updatedAt": "2026-12-09T22:30:19.664Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -75,6 +75,23 @@
     }
   ],
   "items": [
+    {
+      "id": "625e940b3c55",
+      "title": "ガンホー、新作スマホゲーム「ラグナロク：アドベンチャーズ」の国内配信開始",
+      "url": "https://kabu-ir.com/article/522247514.html",
+      "host": "kabu-ir.com",
+      "source": "kabu-ir.com",
+      "summary": "",
+      "publishedAt": "2026-12-09T22:14:03.000Z",
+      "image": "",
+      "scope": "ragad",
+      "categories": [
+        "release"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "67e731b07950",
       "title": "【ラグナロク：ニューワールド】配信日と事前登録情報｜最新情報｜ラグニュー",
