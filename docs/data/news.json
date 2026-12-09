@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-09T11:00:18.013Z",
+  "updatedAt": "2026-12-09T11:30:25.856Z",
   "updateGapMin": 30,
   "topics": [
     {
-      "id": "5bbb23a3ac84",
-      "title": "Page 2 / スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
+      "id": "7f375a376149",
+      "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
       "summary": "",
-      "url": "https://www.4gamer.net/games/033/G103301/20261209029/index_2.html",
+      "url": "https://www.4gamer.net/games/033/G103301/20261209029/",
       "image": "https://www.4gamer.net/games/033/G103301/20261209029/SS/001.jpg",
       "leadSource": "4Gamer.net",
       "publishedAt": "2026-12-09T08:43:04.000Z",
       "sourceCount": 7,
-      "articleCount": 8,
+      "articleCount": 7,
       "categories": [
         "news",
         "release"
@@ -19,16 +19,9 @@
       "keywords": [
         "サービス",
         "正式サービス",
-        "オートバトル"
+        "正式"
       ],
       "articles": [
-        {
-          "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
-          "url": "https://www.4gamer.net/games/033/G103301/20261209029/",
-          "source": "4Gamer.net",
-          "publishedAt": "2026-12-09T08:43:04.000Z",
-          "isPR": false
-        },
         {
           "title": "延期されていた「ラグナロク：アドベンチャーズ」正式サービスがついに開始 手軽さも重視した「RO」シリーズのオートバトルRPG",
           "url": "https://game.watch.impress.co.jp/docs/news/2163337.html",
@@ -75,25 +68,6 @@
     }
   ],
   "items": [
-    {
-      "id": "5bbb23a3ac84",
-      "title": "Page 2 / スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
-      "url": "https://www.4gamer.net/games/033/G103301/20261209029/index_2.html",
-      "host": "4gamer.net",
-      "source": "4Gamer.net",
-      "summary": "",
-      "publishedAt": "2026-12-09T08:43:04.000Z",
-      "image": "https://www.4gamer.net/games/033/G103301/20261209029/SS/001.jpg",
-      "scope": "ragad",
-      "categories": [
-        "news"
-      ],
-      "systems": [
-        "auto-battle"
-      ],
-      "viaGoogle": false,
-      "isNew": true
-    },
     {
       "id": "7f375a376149",
       "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
@@ -147,7 +121,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b87a4ece714d",
@@ -203,7 +177,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "12a55f76d77c",
@@ -242,6 +216,23 @@
       ],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "f7f64d96cc35",
+      "title": "＜画像17 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52056.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-09T00:53:59.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "345b3d88fb6e",
@@ -288,23 +279,6 @@
       "summary": "",
       "publishedAt": "2026-12-06T17:15:57.000Z",
       "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "66a6b6dbefb2",
-      "title": "ラグナロクオンライン、コスたまHairCollectionXIIを11月4日より販売へ",
-      "url": "https://news.dellows.jp/1020170/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-06T12:09:01.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1020170_1.jpg",
       "scope": "series",
       "categories": [
         "news"
