@@ -1,5 +1,40 @@
 [
  {
+  "id": "b87a4ece714d",
+  "title": "『ラグナロク：アドベンチャーズ』が12月9日に正式サービス開始！ 全員もらえる報酬とギフトカード企画も",
+  "url": "https://www.appbank.net/2026/12/09/game/3196367.php",
+  "host": "appbank.net",
+  "source": "AppBank",
+  "summary": "",
+  "publishedAt": "2026-12-09T08:14:06.000Z",
+  "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261209_155942_386_01.webp",
+  "scope": "ragad",
+  "categories": [
+   "release",
+   "campaign"
+  ],
+  "systems": [
+   "card"
+  ]
+ },
+ {
+  "id": "f37e2dafa275",
+  "title": "いつでも片手で手軽に遊べるかんたんオートバトルRPG「ラグナロク:アドベンチャーズ」国内での正式サービスが開始！",
+  "url": "https://www.gamer.ne.jp/news/202612090028/",
+  "host": "gamer.ne.jp",
+  "source": "Gamer",
+  "summary": "",
+  "publishedAt": "2026-12-09T08:05:00.000Z",
+  "image": "",
+  "scope": "ragad",
+  "categories": [
+   "release"
+  ],
+  "systems": [
+   "auto-battle"
+  ]
+ },
+ {
   "id": "83e5a31fabbd",
   "title": "かんたんオートバトルRPG『ラグナロク：アドベンチャーズ』日本国内正式サービス本日開始！",
   "url": "https://appmedia.jp/news/80642809",
@@ -11,6 +46,23 @@
   "scope": "ragad",
   "categories": [
    "guide",
+   "release"
+  ],
+  "systems": [
+   "auto-battle"
+  ]
+ },
+ {
+  "id": "12a55f76d77c",
+  "title": "【ラグナロク：アドベンチャーズ】かんたんオートバトルRPG『ラグナロク：アドベンチャーズ』日本国内正式サービス本日開始！",
+  "url": "https://www.sankei.com/pressrelease/prtimes/MUGJQPEN6VJOVCJBSJYA5GXIOM/",
+  "host": "sankei.com",
+  "source": "産経ニュース",
+  "summary": "",
+  "publishedAt": "2026-12-09T06:52:34.000Z",
+  "image": "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2FUY2434YZPRNCNEUCL6DQ5OUMTM?auth=c9d96ed34d4dc9077abe5f8e55dc9c24ddeeb13212c73cf8c26f52e97806fab4&quality=50&smart=true&width=1200&height=675",
+  "scope": "ragad",
+  "categories": [
    "release"
   ],
   "systems": [
