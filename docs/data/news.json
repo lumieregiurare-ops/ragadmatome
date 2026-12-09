@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:30:32.682Z",
+  "updatedAt": "2026-12-09T16:00:21.629Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -10,8 +10,8 @@
       "image": "https://www.4gamer.net/games/033/G103301/20261209029/SS/001.jpg",
       "leadSource": "4Gamer.net",
       "publishedAt": "2026-12-09T08:43:04.000Z",
-      "sourceCount": 7,
-      "articleCount": 7,
+      "sourceCount": 8,
+      "articleCount": 8,
       "categories": [
         "news",
         "release"
@@ -48,6 +48,13 @@
           "url": "https://www.gamer.ne.jp/news/202612090028/",
           "source": "Gamer",
           "publishedAt": "2026-12-09T08:05:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "ガンホー、『ラグナロク：アドベンチャーズ』の国内サービス開始",
+          "url": "https://news.dellows.jp/1598543/",
+          "source": "Dellows News",
+          "publishedAt": "2026-12-09T06:52:34.000Z",
           "isPR": false
         },
         {
@@ -195,7 +202,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f00afda40420",
@@ -213,6 +220,23 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "4fb78d6455cb",
+      "title": "ガンホー、『ラグナロク：アドベンチャーズ』の国内サービス開始",
+      "url": "https://news.dellows.jp/1598543/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-09T06:52:34.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1598543_1.jpg",
+      "scope": "ragad",
+      "categories": [
+        "release"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "12a55f76d77c",
