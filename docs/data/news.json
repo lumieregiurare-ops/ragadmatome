@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:30:19.950Z",
+  "updatedAt": "2026-12-10T11:00:20.871Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -173,23 +173,6 @@
       "isNew": false
     },
     {
-      "id": "17dfeebc3b46",
-      "title": "コスプレ美女多数！「ラグナロク ファン感謝祭」レポ",
-      "url": "https://www.walkerplus.com/article/6341/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-09T17:27:40.000Z",
-      "image": "https://news.walkerplus.com/article/6341/15147_615.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
       "id": "67e731b07950",
       "title": "【ラグナロク：ニューワールド】配信日と事前登録情報｜最新情報｜ラグニュー",
       "url": "https://appmedia.jp/newgame/80560939",
@@ -300,6 +283,25 @@
       ],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "250c4ebc0de5",
+      "title": "『ラグナロク：アドベンチャーズ』のゲーム概要や公式発表の情報まとめ！育成の奥深さも味わえるオートバトルRPG",
+      "url": "https://gamewith.jp/gamedb/18047/articles/61864",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-09T07:15:35.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/18047/rectangle/61864.png?t=1796203902",
+      "scope": "ragad",
+      "categories": [
+        "guide"
+      ],
+      "systems": [
+        "auto-battle"
+      ],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "f00afda40420",
