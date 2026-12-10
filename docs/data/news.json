@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:00:22.057Z",
+  "updatedAt": "2026-12-10T02:30:26.118Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -72,9 +72,54 @@
           "isPR": false
         }
       ]
+    },
+    {
+      "id": "5f9fd57f7ea6",
+      "title": "【ラグナロク：アドベンチャーズ】評価レビュー！懐かしい世界をサクッと遊べる放置育成RPG",
+      "summary": "",
+      "url": "https://apps-island.com/ragnarokadv",
+      "image": "https://apps-island.com/wp-content/uploads/2026/12/ragnarokadv1.webp",
+      "leadSource": "アプリ島",
+      "publishedAt": "2026-12-10T02:19:04.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "guide"
+      ],
+      "keywords": [
+        "評価"
+      ],
+      "articles": [
+        {
+          "title": "ラグナロク：アドベンチャーズの評価とアプリ情報",
+          "url": "https://gamewith.jp/gamedb/18047",
+          "source": "GameWith",
+          "publishedAt": "2026-12-09T07:00:12.000Z",
+          "isPR": false
+        }
+      ]
     }
   ],
   "items": [
+    {
+      "id": "5f9fd57f7ea6",
+      "title": "【ラグナロク：アドベンチャーズ】評価レビュー！懐かしい世界をサクッと遊べる放置育成RPG",
+      "url": "https://apps-island.com/ragnarokadv",
+      "host": "apps-island.com",
+      "source": "アプリ島",
+      "summary": "",
+      "publishedAt": "2026-12-10T02:19:04.000Z",
+      "image": "https://apps-island.com/wp-content/uploads/2026/12/ragnarokadv1.webp",
+      "scope": "ragad",
+      "categories": [
+        "guide"
+      ],
+      "systems": [
+        "auto-battle"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "625e940b3c55",
       "title": "ガンホー、新作スマホゲーム「ラグナロク：アドベンチャーズ」の国内配信開始",
