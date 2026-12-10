@@ -4,8 +4,8 @@
     "version": "1.0.13",
     "versionDate": "2026-12-08T08:00:00Z",
     "releaseDate": "2026-12-08T08:00:00Z",
-    "rating": 3.375,
-    "ratingCount": 8,
+    "rating": 3.55556,
+    "ratingCount": 9,
     "size": 2804,
     "minOs": "17.0",
     "notes": "軽微な不具合を修正",
@@ -20,7 +20,7 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/e4/48/7be4482d-4c32-4efb-6824-dfd17844a882/_U30b9_U30c8_U30a2_U753b_U50cf07_1290_U00d72796.jpg.png/320x480bb.jpg"
     ],
     "advisory": "12+",
-    "checkedAt": "2026-12-10T08:00:18.179Z"
+    "checkedAt": "2026-12-10T08:30:18.782Z"
   },
   "history": [
     {
@@ -287,8 +287,8 @@
     ],
     [
       "2026-12-10",
-      3.375,
-      8
+      3.55556,
+      9
     ]
   ]
 }
