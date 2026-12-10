@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:30:18.423Z",
+  "updatedAt": "2026-12-10T08:00:18.179Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -102,6 +102,23 @@
   ],
   "items": [
     {
+      "id": "eff2b3c65900",
+      "title": "人気ケモミミパン屋アクション『アルタ』大型アプデで“温泉リゾート”の開発ができるように。そのほか来年初頭には『ラグナロクオンライン』コラボDLCも決定",
+      "url": "https://automaton-media.com/articles/newsjp/20261210-483825/",
+      "host": "automaton-media.com",
+      "source": "AUTOMATON",
+      "summary": "",
+      "publishedAt": "2026-12-10T03:28:02.000Z",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483825-header.jpg",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "5f9fd57f7ea6",
       "title": "【ラグナロク：アドベンチャーズ】評価レビュー！懐かしい世界をサクッと遊べる放置育成RPG",
       "url": "https://apps-island.com/ragnarokadv",
@@ -136,6 +153,23 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "17dfeebc3b46",
+      "title": "コスプレ美女多数！「ラグナロク ファン感謝祭」レポ",
+      "url": "https://www.walkerplus.com/article/6341/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-09T17:27:40.000Z",
+      "image": "https://news.walkerplus.com/article/6341/15147_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "67e731b07950",
@@ -320,6 +354,23 @@
       ],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "f7f64d96cc35",
+      "title": "＜画像17 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52056.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-09T00:53:59.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "345b3d88fb6e",
