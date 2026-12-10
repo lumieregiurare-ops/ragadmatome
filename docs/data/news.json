@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:30:20.528Z",
+  "updatedAt": "2026-12-10T17:00:20.382Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -192,24 +192,6 @@
       "isNew": false
     },
     {
-      "id": "67e731b07950",
-      "title": "【ラグナロク：ニューワールド】配信日と事前登録情報｜最新情報｜ラグニュー",
-      "url": "https://appmedia.jp/newgame/80560939",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-09T11:56:14.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/11/main_result-43.webp",
-      "scope": "series",
-      "categories": [
-        "guide",
-        "release"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "7f375a376149",
       "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
       "url": "https://www.4gamer.net/games/033/G103301/20261209029/",
@@ -300,6 +282,24 @@
       "systems": [
         "auto-battle"
       ],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "67e731b07950",
+      "title": "【ラグナロク：ニューワールド】配信日と事前登録情報｜最新情報｜ラグニュー",
+      "url": "https://appmedia.jp/newgame/80560939",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/main_result-43.webp",
+      "scope": "series",
+      "categories": [
+        "guide",
+        "release"
+      ],
+      "systems": [],
       "viaGoogle": false,
       "isNew": false
     },
