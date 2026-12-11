@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:30:20.410Z",
+  "updatedAt": "2026-12-11T13:00:16.257Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -60,7 +60,7 @@
         {
           "title": "【ラグナロク：アドベンチャーズ】かんたんオートバトルRPG『ラグナロク：アドベンチャーズ』日本国内正式サービス本日開始！",
           "url": "https://www.sankei.com/pressrelease/prtimes/MUGJQPEN6VJOVCJBSJYA5GXIOM/",
-          "source": "ライブドアニュース",
+          "source": "PR TIMES",
           "publishedAt": "2026-12-09T06:52:34.000Z",
           "isPR": false
         }
@@ -129,7 +129,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5f9fd57f7ea6",
@@ -182,7 +182,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7f375a376149",
@@ -294,7 +294,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5f3de7f3d730",
@@ -372,7 +372,7 @@
       "title": "【ラグナロク：アドベンチャーズ】かんたんオートバトルRPG『ラグナロク：アドベンチャーズ』日本国内正式サービス本日開始！",
       "url": "https://www.sankei.com/pressrelease/prtimes/MUGJQPEN6VJOVCJBSJYA5GXIOM/",
       "host": "sankei.com",
-      "source": "ライブドアニュース",
+      "source": "PR TIMES",
       "summary": "",
       "publishedAt": "2026-12-09T06:52:34.000Z",
       "image": "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2FUY2434YZPRNCNEUCL6DQ5OUMTM?auth=c9d96ed34d4dc9077abe5f8e55dc9c24ddeeb13212c73cf8c26f52e97806fab4&quality=50&smart=true&width=1200&height=675",
@@ -401,7 +401,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     }
   ]
 }
