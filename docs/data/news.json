@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:00:18.069Z",
+  "updatedAt": "2026-12-11T03:30:18.026Z",
   "updateGapMin": 30,
   "topics": [
     {
@@ -277,6 +277,24 @@
       ],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "67e731b07950",
+      "title": "【ラグナロク：ニューワールド】配信日と事前登録情報｜最新情報｜ラグニュー",
+      "url": "https://appmedia.jp/newgame/80560939",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/11/main_result-43.webp",
+      "scope": "series",
+      "categories": [
+        "guide",
+        "release"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "5f3de7f3d730",
