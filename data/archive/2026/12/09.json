@@ -15,6 +15,23 @@
   "systems": []
  },
  {
+  "id": "b609dd0f1360",
+  "title": "延期されていた「ラグナロク：アドベンチャーズ」正式サービスがついに開始手軽さも重視した「RO」シリーズのオートバトルRPG",
+  "url": "https://game.watch.impress.co.jp/docs/news/2163337.html",
+  "host": "game.watch.impress.co.jp",
+  "source": "Excite エキサイト",
+  "summary": "",
+  "publishedAt": "2026-12-09T09:04:05.000Z",
+  "image": "https://game.watch.impress.co.jp/img/gmw/list/2163/337/1.jpg",
+  "scope": "ragad",
+  "categories": [
+   "release"
+  ],
+  "systems": [
+   "auto-battle"
+  ]
+ },
+ {
   "id": "7f375a376149",
   "title": "スマートフォン向けオートバトルRPG「ラグナロク：アドベンチャーズ」，国内サービスを開始",
   "url": "https://www.4gamer.net/games/033/G103301/20261209029/",
@@ -43,23 +60,6 @@
   "scope": "ragad",
   "categories": [
    "news"
-  ],
-  "systems": [
-   "auto-battle"
-  ]
- },
- {
-  "id": "b609dd0f1360",
-  "title": "延期されていた「ラグナロク：アドベンチャーズ」正式サービスがついに開始 手軽さも重視した「RO」シリーズのオートバトルRPG",
-  "url": "https://game.watch.impress.co.jp/docs/news/2163337.html",
-  "host": "game.watch.impress.co.jp",
-  "source": "GAME Watch",
-  "summary": "",
-  "publishedAt": "2026-12-09T08:40:41.000Z",
-  "image": "https://game.watch.impress.co.jp/img/gmw/list/2163/337/1.jpg",
-  "scope": "ragad",
-  "categories": [
-   "release"
   ],
   "systems": [
    "auto-battle"
