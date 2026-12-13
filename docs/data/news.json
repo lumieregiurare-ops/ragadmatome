@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:30:17.505Z",
+  "updatedAt": "2026-12-13T18:00:26.836Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -19,6 +19,23 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "17dfeebc3b46",
+      "title": "コスプレ美女多数！「ラグナロク ファン感謝祭」レポ",
+      "url": "https://www.walkerplus.com/article/6341/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-13T01:36:40.000Z",
+      "image": "https://news.walkerplus.com/article/6341/15147_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     }
   ]
 }
