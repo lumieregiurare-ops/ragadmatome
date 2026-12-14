@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:00:25.470Z",
+  "updatedAt": "2026-12-14T08:30:24.843Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -18,7 +18,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c0bdcf6637d5",
@@ -35,7 +35,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8b798a4c6c28",
@@ -52,7 +52,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17dfeebc3b46",
