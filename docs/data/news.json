@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T11:00:23.039Z",
+  "updatedAt": "2026-12-15T11:30:22.285Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
     {
-      "id": "775ed3ba20e8",
-      "title": "「ラグナロクオンライン」で高難易度コンテンツ「深淵の回廊」が復刻開催！新しい難易度「アビス4」も追加",
-      "url": "https://www.gamer.ne.jp/news/202612150049/",
-      "host": "gamer.ne.jp",
-      "source": "Gamer",
+      "id": "d9a7123c29cf",
+      "title": "【ラグナロクオンライン】高難易度コンテンツ「深淵の回廊」復刻開催！",
+      "url": "https://animeanime.jp/release/prtimes/20261215/334440.html",
+      "host": "animeanime.jp",
+      "source": "ニコニコニュース",
       "summary": "",
-      "publishedAt": "2026-12-15T08:47:00.000Z",
-      "image": "",
+      "publishedAt": "2026-12-15T11:00:17.000Z",
+      "image": "https://animeanime.jp/release/imgs/list/584498.jpg",
       "scope": "series",
       "categories": [
         "event"
@@ -21,14 +21,14 @@
       "isNew": false
     },
     {
-      "id": "d9a7123c29cf",
-      "title": "【ラグナロクオンライン】高難易度コンテンツ「深淵の回廊」復刻開催！",
-      "url": "https://animeanime.jp/release/prtimes/20261215/334440.html",
-      "host": "animeanime.jp",
-      "source": "Infoseek",
+      "id": "775ed3ba20e8",
+      "title": "「ラグナロクオンライン」で高難易度コンテンツ「深淵の回廊」が復刻開催！新しい難易度「アビス4」も追加",
+      "url": "https://www.gamer.ne.jp/news/202612150049/",
+      "host": "gamer.ne.jp",
+      "source": "Gamer",
       "summary": "",
-      "publishedAt": "2026-12-15T03:45:24.000Z",
-      "image": "https://animeanime.jp/release/imgs/list/584498.jpg",
+      "publishedAt": "2026-12-15T08:47:00.000Z",
+      "image": "",
       "scope": "series",
       "categories": [
         "event"
