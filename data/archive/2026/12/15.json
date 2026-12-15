@@ -1,5 +1,20 @@
 [
  {
+  "id": "d9a7123c29cf",
+  "title": "【ラグナロクオンライン】高難易度コンテンツ「深淵の回廊」復刻開催！",
+  "url": "https://animeanime.jp/release/prtimes/20261215/334440.html",
+  "host": "animeanime.jp",
+  "source": "Infoseek",
+  "summary": "",
+  "publishedAt": "2026-12-15T03:45:24.000Z",
+  "image": "https://animeanime.jp/release/imgs/list/584498.jpg",
+  "scope": "series",
+  "categories": [
+   "event"
+  ],
+  "systems": []
+ },
+ {
   "id": "8d7b96bc4fc0",
   "title": "「ラグナロク:アドベンチャーズ」正式サービスが開始！片手で遊べる縦画面＆放置育成を採用したオートバトルRPG",
   "url": "https://www.onlinegamer.jp/news/202612150001/",
@@ -28,21 +43,6 @@
   "scope": "series",
   "categories": [
    "news"
-  ],
-  "systems": []
- },
- {
-  "id": "d9a7123c29cf",
-  "title": "【ラグナロクオンライン】高難易度コンテンツ「深淵の回廊」復刻開催！",
-  "url": "https://animeanime.jp/release/prtimes/20261215/334440.html",
-  "host": "animeanime.jp",
-  "source": "アニメ！アニメ！",
-  "summary": "",
-  "publishedAt": "2026-12-15T02:17:40.000Z",
-  "image": "https://animeanime.jp/release/imgs/list/584498.jpg",
-  "scope": "series",
-  "categories": [
-   "event"
   ],
   "systems": []
  }
