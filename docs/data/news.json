@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:00:16.736Z",
+  "updatedAt": "2026-12-15T04:30:21.629Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
@@ -34,6 +34,23 @@
       "scope": "series",
       "categories": [
         "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "d9a7123c29cf",
+      "title": "【ラグナロクオンライン】高難易度コンテンツ「深淵の回廊」復刻開催！",
+      "url": "https://animeanime.jp/release/prtimes/20261215/334440.html",
+      "host": "animeanime.jp",
+      "source": "アニメ！アニメ！",
+      "summary": "",
+      "publishedAt": "2026-12-15T02:17:40.000Z",
+      "image": "https://animeanime.jp/release/imgs/list/584498.jpg",
+      "scope": "series",
+      "categories": [
+        "event"
       ],
       "systems": [],
       "viaGoogle": false,
