@@ -1,8 +1,27 @@
 {
-  "updatedAt": "2026-12-15T03:00:17.402Z",
+  "updatedAt": "2026-12-15T03:30:33.415Z",
   "updateGapMin": 30,
   "topics": [],
   "items": [
+    {
+      "id": "8d7b96bc4fc0",
+      "title": "「ラグナロク:アドベンチャーズ」正式サービスが開始！片手で遊べる縦画面＆放置育成を採用したオートバトルRPG",
+      "url": "https://www.onlinegamer.jp/news/202612150001/",
+      "host": "onlinegamer.jp",
+      "source": "OnlineGamer",
+      "summary": "",
+      "publishedAt": "2026-12-15T02:51:00.000Z",
+      "image": "",
+      "scope": "ragad",
+      "categories": [
+        "release"
+      ],
+      "systems": [
+        "auto-battle"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "42e8faf04e80",
       "title": "＜画像11 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
