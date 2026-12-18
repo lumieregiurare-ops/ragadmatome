@@ -1,25 +1,8 @@
 {
-  "updatedAt": "2026-12-18T07:16:47.593Z",
+  "updatedAt": "2026-12-18T14:01:32.848Z",
   "updateGapMin": 301,
   "topics": [],
   "items": [
-    {
-      "id": "8b798a4c6c28",
-      "title": "＜画像16 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
-      "url": "https://www.walkerplus.com/article/14387/image52055.html",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-17T06:32:39.000Z",
-      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
     {
       "id": "42e8faf04e80",
       "title": "＜画像11 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
@@ -36,6 +19,23 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "f7f64d96cc35",
+      "title": "＜画像17 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52056.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-16T22:42:14.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     },
     {
       "id": "37c5b4e18cc7",
@@ -100,57 +100,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "a170b9f1eb66",
-      "title": "『ラグナロクオンライン』高難易度「深淵の回廊」が復刻！ 12月15日から",
-      "url": "https://www.appbank.net/2026/12/15/game/3203138.php",
-      "host": "appbank.net",
-      "source": "AppBank",
-      "summary": "",
-      "publishedAt": "2026-12-15T13:05:21.000Z",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261215_120751_437_01.webp",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "d9a7123c29cf",
-      "title": "【ラグナロクオンライン】高難易度コンテンツ「深淵の回廊」復刻開催！",
-      "url": "https://animeanime.jp/release/prtimes/20261215/334440.html",
-      "host": "animeanime.jp",
-      "source": "ニコニコニュース",
-      "summary": "",
-      "publishedAt": "2026-12-15T11:00:17.000Z",
-      "image": "https://animeanime.jp/release/imgs/list/584498.jpg",
-      "scope": "series",
-      "categories": [
-        "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "775ed3ba20e8",
-      "title": "「ラグナロクオンライン」で高難易度コンテンツ「深淵の回廊」が復刻開催！新しい難易度「アビス4」も追加",
-      "url": "https://www.gamer.ne.jp/news/202612150049/",
-      "host": "gamer.ne.jp",
-      "source": "Gamer",
-      "summary": "",
-      "publishedAt": "2026-12-15T08:47:00.000Z",
-      "image": "",
-      "scope": "series",
-      "categories": [
-        "event"
       ],
       "systems": [],
       "viaGoogle": false,
