@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:43:16.923Z",
+  "updatedAt": "2026-12-18T07:16:47.593Z",
   "updateGapMin": 301,
   "topics": [],
   "items": [
@@ -18,7 +18,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "42e8faf04e80",
@@ -151,42 +151,6 @@
       "scope": "series",
       "categories": [
         "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "8d7b96bc4fc0",
-      "title": "「ラグナロク:アドベンチャーズ」正式サービスが開始！片手で遊べる縦画面＆放置育成を採用したオートバトルRPG",
-      "url": "https://www.onlinegamer.jp/news/202612150001/",
-      "host": "onlinegamer.jp",
-      "source": "千葉テレビ放送株式会社",
-      "summary": "",
-      "publishedAt": "2026-12-15T02:59:19.000Z",
-      "image": "",
-      "scope": "ragad",
-      "categories": [
-        "release"
-      ],
-      "systems": [
-        "auto-battle"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "7dcce8e0ffb3",
-      "title": "ラグナロクオンライン、「深淵の回廊」に新難易度を追加",
-      "url": "https://news.dellows.jp/1678336/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-15T02:17:40.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1678336_1.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
       ],
       "systems": [],
       "viaGoogle": false,
