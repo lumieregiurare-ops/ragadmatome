@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:13:08.658Z",
+  "updatedAt": "2026-12-20T08:15:30.761Z",
   "updateGapMin": 177,
   "topics": [],
   "items": [
@@ -18,7 +18,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17dfeebc3b46",
@@ -32,23 +32,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "62e03bb49600",
-      "title": "【ラグナロクX】MVP/MINIモンスター攻略【ROX】",
-      "url": "https://gamewith.jp/ragnarokx/475964",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-17T04:16:54.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/475964.png?date=1732868561",
-      "scope": "series",
-      "categories": [
-        "guide"
       ],
       "systems": [],
       "viaGoogle": false,
