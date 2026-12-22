@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-22T04:08:45.083Z",
-  "updateGapMin": 278,
+  "updatedAt": "2026-12-22T11:41:16.639Z",
+  "updateGapMin": 367,
   "topics": [],
   "items": [
+    {
+      "id": "ff79578da60e",
+      "title": "「ラグナロクオンライン」お正月イベント「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」が開催！ (全2枚)",
+      "url": "https://www.gamer.ne.jp/news/202612220037/image/1/",
+      "host": "gamer.ne.jp",
+      "source": "Gamer",
+      "summary": "",
+      "publishedAt": "2026-12-22T06:34:28.000Z",
+      "image": "",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "7215daebe80a",
       "title": "『ラグナロクオンライン』正月イベント「アマツ喜気羊羊詣で」開催、三が日は餅つき大会も",
@@ -10,11 +27,45 @@
       "host": "appget.com",
       "source": "アプリゲット",
       "summary": "",
-      "publishedAt": "2026-12-22T02:33:29.000Z",
+      "publishedAt": "2026-12-22T02:41:44.000Z",
       "image": "https://appget.com/news/59ff74cbd305efcba0af/images/dfd478e3427b35639c19fc8df104157c81018cd71246747a0214cf6e5c91047e",
       "scope": "series",
       "categories": [
         "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "dfa69128d5ad",
+      "title": "【ラグナロクオンライン】干支神さまと光来山で新年を祝おう！「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」開催！",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000002222_000025063/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
+      "summary": "",
+      "publishedAt": "2026-12-22T02:17:24.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "8b798a4c6c28",
+      "title": "＜画像16 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52055.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-21T16:20:02.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
       ],
       "systems": [],
       "viaGoogle": false,
@@ -38,23 +89,6 @@
       "isNew": false
     },
     {
-      "id": "ad8f0aba5b78",
-      "title": "＜画像15 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
-      "url": "https://www.walkerplus.com/article/14387/image52054.html",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-20T20:12:31.000Z",
-      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "42e8faf04e80",
       "title": "＜画像11 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
       "url": "https://www.walkerplus.com/article/14387/image52050.html",
@@ -62,23 +96,6 @@
       "source": "ウォーカープラス",
       "summary": "",
       "publishedAt": "2026-12-20T09:38:29.000Z",
-      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "f7f64d96cc35",
-      "title": "＜画像17 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
-      "url": "https://www.walkerplus.com/article/14387/image52056.html",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-19T20:09:10.000Z",
       "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
       "scope": "series",
       "categories": [
