@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-21T23:30:55.290Z",
-  "updateGapMin": 255,
+  "updatedAt": "2026-12-22T04:08:45.083Z",
+  "updateGapMin": 278,
   "topics": [],
   "items": [
+    {
+      "id": "7215daebe80a",
+      "title": "『ラグナロクオンライン』正月イベント「アマツ喜気羊羊詣で」開催、三が日は餅つき大会も",
+      "url": "https://appget.com/c/news/2000080/59ff74cbd305efcba0af/",
+      "host": "appget.com",
+      "source": "アプリゲット",
+      "summary": "",
+      "publishedAt": "2026-12-22T02:33:29.000Z",
+      "image": "https://appget.com/news/59ff74cbd305efcba0af/images/dfd478e3427b35639c19fc8df104157c81018cd71246747a0214cf6e5c91047e",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "17dfeebc3b46",
       "title": "コスプレ美女多数！「ラグナロク ファン感謝祭」レポ",
