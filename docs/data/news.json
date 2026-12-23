@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-23T10:49:26.135Z",
-  "updateGapMin": 306,
-  "topics": [],
+  "updatedAt": "2026-12-23T17:41:09.320Z",
+  "updateGapMin": 397,
+  "topics": [
+    {
+      "id": "a5ea0117871f",
+      "title": "「ラグナロク:アドベンチャーズ」マイタウンに「釣り場」や「ホリデーゲーム」が登場！魂の欠片を集めてタウンパートナーを召喚しよう",
+      "summary": "",
+      "url": "https://www.gamer.ne.jp/news/202612230062/",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1825141_1.jpg",
+      "leadSource": "Gamer",
+      "publishedAt": "2026-12-23T10:38:00.000Z",
+      "sourceCount": 3,
+      "articleCount": 3,
+      "categories": [
+        "news"
+      ],
+      "keywords": [
+        "マイタウン",
+        "登場",
+        "新機能"
+      ],
+      "articles": [
+        {
+          "title": "『ラグナロク：アドベンチャーズ』に新機能、マイタウンに釣り場など",
+          "url": "https://news.dellows.jp/1825141/",
+          "source": "Dellows News",
+          "publishedAt": "2026-12-23T10:08:40.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
+          "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
+          "source": "PR TIMES",
+          "publishedAt": "2026-12-23T10:08:40.000Z",
+          "isPR": false
+        }
+      ]
+    }
+  ],
   "items": [
     {
       "id": "a5ea0117871f",
@@ -21,7 +57,7 @@
         "fishing"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "82e0cc0c54e1",
@@ -41,11 +77,11 @@
         "fishing"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2be2f6b6084d",
-      "title": "『ラグナロクオンライン』はeスポーツ元年のずっと前からeスポーツだった。観戦ツールも高額賞金もなし、それでも諦めなかったド根性大会づくり",
+      "title": "『ラグナロクオンライン』はeスポーツ元年のずっと前からeスポーツだった。観戦ツールも高額賞金もなし、力技と工夫で解決してきたド根性大会づくり",
       "url": "https://app.famitsu.com/article/202612/98111",
       "host": "app.famitsu.com",
       "source": "ファミ通",
@@ -57,6 +93,45 @@
         "news"
       ],
       "systems": [],
+      "viaGoogle": false,
+      "isNew": false
+    },
+    {
+      "id": "8b1720df10ef",
+      "title": "『ラグナロク：アドベンチャーズ』に新機能、マイタウンに釣り場など",
+      "url": "https://news.dellows.jp/1825141/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-23T10:08:40.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1825141_1.jpg",
+      "scope": "ragad",
+      "categories": [
+        "news"
+      ],
+      "systems": [
+        "town",
+        "fishing"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "b5f78cc4ff02",
+      "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
+      "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
+      "host": "prtimes.com",
+      "source": "PR TIMES",
+      "summary": "",
+      "publishedAt": "2026-12-23T10:08:40.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2224/25063-2224-fdaeb49355cb1dbb4bff1a331189b4ce-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "scope": "ragad",
+      "categories": [
+        "news"
+      ],
+      "systems": [
+        "town"
+      ],
       "viaGoogle": false,
       "isNew": true
     },
@@ -116,7 +191,7 @@
       "title": "【ラグナロクオンライン】干支神さまと光来山で新年を祝おう！「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」開催！",
       "url": "https://news.infoseek.co.jp/article/prtimes_000002222_000025063/",
       "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
+      "source": "イザ！",
       "summary": "",
       "publishedAt": "2026-12-22T02:17:24.000Z",
       "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
@@ -127,6 +202,40 @@
       "systems": [],
       "viaGoogle": false,
       "isNew": false
+    },
+    {
+      "id": "8b798a4c6c28",
+      "title": "＜画像16 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52055.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-21T16:20:02.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "17dfeebc3b46",
+      "title": "コスプレ美女多数！「ラグナロク ファン感謝祭」レポ",
+      "url": "https://www.walkerplus.com/article/6341/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-21T14:36:58.000Z",
+      "image": "https://news.walkerplus.com/article/6341/15147_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
     }
   ]
 }

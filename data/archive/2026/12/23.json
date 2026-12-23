@@ -37,7 +37,7 @@
  },
  {
   "id": "2be2f6b6084d",
-  "title": "『ラグナロクオンライン』はeスポーツ元年のずっと前からeスポーツだった。観戦ツールも高額賞金もなし、それでも諦めなかったド根性大会づくり",
+  "title": "『ラグナロクオンライン』はeスポーツ元年のずっと前からeスポーツだった。観戦ツールも高額賞金もなし、力技と工夫で解決してきたド根性大会づくり",
   "url": "https://app.famitsu.com/article/202612/98111",
   "host": "app.famitsu.com",
   "source": "ファミ通",
@@ -49,5 +49,40 @@
    "news"
   ],
   "systems": []
+ },
+ {
+  "id": "8b1720df10ef",
+  "title": "『ラグナロク：アドベンチャーズ』に新機能、マイタウンに釣り場など",
+  "url": "https://news.dellows.jp/1825141/",
+  "host": "news.dellows.jp",
+  "source": "Dellows News",
+  "summary": "",
+  "publishedAt": "2026-12-23T10:08:40.000Z",
+  "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1825141_1.jpg",
+  "scope": "ragad",
+  "categories": [
+   "news"
+  ],
+  "systems": [
+   "town",
+   "fishing"
+  ]
+ },
+ {
+  "id": "b5f78cc4ff02",
+  "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
+  "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
+  "host": "prtimes.com",
+  "source": "PR TIMES",
+  "summary": "",
+  "publishedAt": "2026-12-23T10:08:40.000Z",
+  "image": "https://prcdn.freetls.fastly.net/release_image/25063/2224/25063-2224-fdaeb49355cb1dbb4bff1a331189b4ce-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "scope": "ragad",
+  "categories": [
+   "news"
+  ],
+  "systems": [
+   "town"
+  ]
  }
 ]
