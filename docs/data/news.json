@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T17:41:09.320Z",
-  "updateGapMin": 397,
+  "updatedAt": "2026-12-23T22:15:14.818Z",
+  "updateGapMin": 306,
   "topics": [
     {
       "id": "a5ea0117871f",
@@ -39,6 +39,23 @@
     }
   ],
   "items": [
+    {
+      "id": "acf1d0a1391f",
+      "title": "【RO】クリスマスも一緒にROしよっ！【 #黒狼ななせ 】【ラグナロクオンライン】【B鯖】【復帰者】",
+      "url": "https://t.co/wEhEthPj5N",
+      "host": "t.co",
+      "source": "Howl.link",
+      "summary": "",
+      "publishedAt": "2026-12-23T15:02:02.000Z",
+      "image": "",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "a5ea0117871f",
       "title": "「ラグナロク:アドベンチャーズ」マイタウンに「釣り場」や「ホリデーゲーム」が登場！魂の欠片を集めてタウンパートナーを召喚しよう",
@@ -114,7 +131,7 @@
         "fishing"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b5f78cc4ff02",
@@ -133,7 +150,7 @@
         "town"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ff79578da60e",
@@ -218,7 +235,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17dfeebc3b46",
@@ -235,7 +252,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     }
   ]
 }
