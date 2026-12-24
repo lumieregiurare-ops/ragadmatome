@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:43:41.010Z",
+  "updatedAt": "2026-12-24T09:27:34.088Z",
   "updateGapMin": 274,
   "topics": [
     {
@@ -19,14 +19,14 @@
       "keywords": [
         "マイタウン",
         "新機能",
-        "登場"
+        "追加"
       ],
       "articles": [
         {
-          "title": "プレスリリース：［ラグナロク：アドベンチャーズ］「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！（PR TIMES）",
-          "url": "https://mainichi.jp/articles/20261224/pr1/00m/020/001000c",
-          "source": "毎日新聞",
-          "publishedAt": "2026-12-24T00:22:49.000Z",
+          "title": "『ラグナロク：アドベンチャーズ』マイタウンに釣り場など追加。施設ごとの解放条件は",
+          "url": "https://gamedrive.jp/news/1798070486",
+          "source": "ゲームドライブ",
+          "publishedAt": "2026-12-24T02:00:00.000Z",
           "isPR": false
         },
         {
@@ -62,6 +62,23 @@
   ],
   "items": [
     {
+      "id": "e69c35d48e0e",
+      "title": "【プレイレビュー】『ラグナロク：ニューワールド』泳いで登って大冒険！シリーズ初のオープンワールドで、懐かしくも新しい『ラグナロク』の世界をCBTで体験",
+      "url": "https://gamewith.jp/gamedb/19147/articles/67757",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-24T07:50:36.000Z",
+      "image": "",
+      "scope": "series",
+      "categories": [
+        "guide"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "f4d1125790b7",
       "title": "『ラグナロク：アドベンチャーズ』「マイタウン」に新機能が追加！釣り場やホリデーゲームなどの新施設が登場！",
       "url": "https://gamewith.jp/gamedb/18047/articles/67867",
@@ -79,23 +96,24 @@
         "fishing"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "7d52959dae93",
-      "title": "プレスリリース：［ラグナロク：アドベンチャーズ］「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！（PR TIMES）",
-      "url": "https://mainichi.jp/articles/20261224/pr1/00m/020/001000c",
-      "host": "mainichi.jp",
-      "source": "毎日新聞",
+      "id": "dbc7e43712f5",
+      "title": "『ラグナロク：アドベンチャーズ』マイタウンに釣り場など追加。施設ごとの解放条件は",
+      "url": "https://gamedrive.jp/news/1798070486",
+      "host": "gamedrive.jp",
+      "source": "ゲームドライブ",
       "summary": "",
-      "publishedAt": "2026-12-24T00:22:49.000Z",
-      "image": "",
+      "publishedAt": "2026-12-24T02:00:00.000Z",
+      "image": "https://gamedrive.jp/img/common/editorial/rag-clean-0-00b243673202a694b30d30d5.png",
       "scope": "ragad",
       "categories": [
         "news"
       ],
       "systems": [
-        "town"
+        "town",
+        "fishing"
       ],
       "viaGoogle": false,
       "isNew": true

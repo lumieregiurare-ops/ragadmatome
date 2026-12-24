@@ -1,5 +1,20 @@
 [
  {
+  "id": "e69c35d48e0e",
+  "title": "【プレイレビュー】『ラグナロク：ニューワールド』泳いで登って大冒険！シリーズ初のオープンワールドで、懐かしくも新しい『ラグナロク』の世界をCBTで体験",
+  "url": "https://gamewith.jp/gamedb/19147/articles/67757",
+  "host": "gamewith.jp",
+  "source": "GameWith",
+  "summary": "",
+  "publishedAt": "2026-12-24T07:50:36.000Z",
+  "image": "",
+  "scope": "series",
+  "categories": [
+   "guide"
+  ],
+  "systems": []
+ },
+ {
   "id": "f4d1125790b7",
   "title": "『ラグナロク：アドベンチャーズ』「マイタウン」に新機能が追加！釣り場やホリデーゲームなどの新施設が登場！",
   "url": "https://gamewith.jp/gamedb/18047/articles/67867",
@@ -11,6 +26,24 @@
   "scope": "ragad",
   "categories": [
    "guide"
+  ],
+  "systems": [
+   "town",
+   "fishing"
+  ]
+ },
+ {
+  "id": "dbc7e43712f5",
+  "title": "『ラグナロク：アドベンチャーズ』マイタウンに釣り場など追加。施設ごとの解放条件は",
+  "url": "https://gamedrive.jp/news/1798070486",
+  "host": "gamedrive.jp",
+  "source": "ゲームドライブ",
+  "summary": "",
+  "publishedAt": "2026-12-24T02:00:00.000Z",
+  "image": "https://gamedrive.jp/img/common/editorial/rag-clean-0-00b243673202a694b30d30d5.png",
+  "scope": "ragad",
+  "categories": [
+   "news"
   ],
   "systems": [
    "town",
