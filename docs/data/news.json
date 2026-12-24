@@ -1,37 +1,59 @@
 {
-  "updatedAt": "2026-12-23T22:15:14.818Z",
-  "updateGapMin": 306,
+  "updatedAt": "2026-12-24T02:43:41.010Z",
+  "updateGapMin": 274,
   "topics": [
     {
-      "id": "a5ea0117871f",
-      "title": "「ラグナロク:アドベンチャーズ」マイタウンに「釣り場」や「ホリデーゲーム」が登場！魂の欠片を集めてタウンパートナーを召喚しよう",
+      "id": "f4d1125790b7",
+      "title": "『ラグナロク：アドベンチャーズ』「マイタウン」に新機能が追加！釣り場やホリデーゲームなどの新施設が登場！",
       "summary": "",
-      "url": "https://www.gamer.ne.jp/news/202612230062/",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1825141_1.jpg",
-      "leadSource": "Gamer",
-      "publishedAt": "2026-12-23T10:38:00.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
+      "url": "https://gamewith.jp/gamedb/18047/articles/67867",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/18047/rectangle/67867.png?t=1798079232",
+      "leadSource": "GameWith",
+      "publishedAt": "2026-12-24T02:27:06.000Z",
+      "sourceCount": 6,
+      "articleCount": 6,
       "categories": [
+        "guide",
         "news"
       ],
       "keywords": [
         "マイタウン",
-        "登場",
-        "新機能"
+        "新機能",
+        "登場"
       ],
       "articles": [
         {
-          "title": "『ラグナロク：アドベンチャーズ』に新機能、マイタウンに釣り場など",
-          "url": "https://news.dellows.jp/1825141/",
-          "source": "Dellows News",
-          "publishedAt": "2026-12-23T10:08:40.000Z",
+          "title": "プレスリリース：［ラグナロク：アドベンチャーズ］「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！（PR TIMES）",
+          "url": "https://mainichi.jp/articles/20261224/pr1/00m/020/001000c",
+          "source": "毎日新聞",
+          "publishedAt": "2026-12-24T00:22:49.000Z",
           "isPR": false
         },
         {
           "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
           "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
-          "source": "PR TIMES",
+          "source": "Infoseek",
+          "publishedAt": "2026-12-24T00:15:23.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「ラグナロク:アドベンチャーズ」マイタウンに「釣り場」や「ホリデーゲーム」が登場！魂の欠片を集めてタウンパートナーを召喚しよう",
+          "url": "https://www.gamer.ne.jp/news/202612230062/",
+          "source": "Gamer",
+          "publishedAt": "2026-12-23T10:38:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『ラグナロク:アドベンチャーズ』マイタウンに釣り場やミニゲームを追加するアップデートを実施",
+          "url": "https://appget.com/c/news/2000100/f70338c88636e8eb714a/",
+          "source": "アプリゲット",
+          "publishedAt": "2026-12-23T10:20:36.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『ラグナロク：アドベンチャーズ』に新機能、マイタウンに釣り場など",
+          "url": "https://news.dellows.jp/1825141/",
+          "source": "Dellows News",
           "publishedAt": "2026-12-23T10:08:40.000Z",
           "isPR": false
         }
@@ -39,6 +61,64 @@
     }
   ],
   "items": [
+    {
+      "id": "f4d1125790b7",
+      "title": "『ラグナロク：アドベンチャーズ』「マイタウン」に新機能が追加！釣り場やホリデーゲームなどの新施設が登場！",
+      "url": "https://gamewith.jp/gamedb/18047/articles/67867",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-24T02:27:06.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/18047/rectangle/67867.png?t=1798079232",
+      "scope": "ragad",
+      "categories": [
+        "guide"
+      ],
+      "systems": [
+        "town",
+        "fishing"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "7d52959dae93",
+      "title": "プレスリリース：［ラグナロク：アドベンチャーズ］「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！（PR TIMES）",
+      "url": "https://mainichi.jp/articles/20261224/pr1/00m/020/001000c",
+      "host": "mainichi.jp",
+      "source": "毎日新聞",
+      "summary": "",
+      "publishedAt": "2026-12-24T00:22:49.000Z",
+      "image": "",
+      "scope": "ragad",
+      "categories": [
+        "news"
+      ],
+      "systems": [
+        "town"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "b5f78cc4ff02",
+      "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
+      "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
+      "host": "prtimes.com",
+      "source": "Infoseek",
+      "summary": "",
+      "publishedAt": "2026-12-24T00:15:23.000Z",
+      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2224/25063-2224-fdaeb49355cb1dbb4bff1a331189b4ce-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "scope": "ragad",
+      "categories": [
+        "news"
+      ],
+      "systems": [
+        "town"
+      ],
+      "viaGoogle": false,
+      "isNew": false
+    },
     {
       "id": "acf1d0a1391f",
       "title": "【RO】クリスマスも一緒にROしよっ！【 #黒狼ななせ 】【ラグナロクオンライン】【B鯖】【復帰者】",
@@ -54,7 +134,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a5ea0117871f",
@@ -134,25 +214,6 @@
       "isNew": false
     },
     {
-      "id": "b5f78cc4ff02",
-      "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
-      "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
-      "host": "prtimes.com",
-      "source": "PR TIMES",
-      "summary": "",
-      "publishedAt": "2026-12-23T10:08:40.000Z",
-      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2224/25063-2224-fdaeb49355cb1dbb4bff1a331189b4ce-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "scope": "ragad",
-      "categories": [
-        "news"
-      ],
-      "systems": [
-        "town"
-      ],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "ff79578da60e",
       "title": "「ラグナロクオンライン」お正月イベント「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」が開催！ (全2枚)",
       "url": "https://www.gamer.ne.jp/news/202612220037/image/1/",
@@ -208,7 +269,7 @@
       "title": "【ラグナロクオンライン】干支神さまと光来山で新年を祝おう！「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」開催！",
       "url": "https://news.infoseek.co.jp/article/prtimes_000002222_000025063/",
       "host": "news.infoseek.co.jp",
-      "source": "イザ！",
+      "source": "Infoseek",
       "summary": "",
       "publishedAt": "2026-12-22T02:17:24.000Z",
       "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
