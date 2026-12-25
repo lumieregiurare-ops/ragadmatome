@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T21:38:06.201Z",
-  "updateGapMin": 293,
+  "updatedAt": "2026-12-25T01:48:27.982Z",
+  "updateGapMin": 274,
   "topics": [
     {
       "id": "f4d1125790b7",
@@ -10,16 +10,16 @@
       "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/18047/rectangle/67867.png?t=1798079232",
       "leadSource": "GameWith",
       "publishedAt": "2026-12-24T02:27:06.000Z",
-      "sourceCount": 6,
-      "articleCount": 6,
+      "sourceCount": 5,
+      "articleCount": 5,
       "categories": [
         "guide",
         "news"
       ],
       "keywords": [
         "マイタウン",
-        "新機能",
-        "追加"
+        "追加",
+        "ホリデーゲーム"
       ],
       "articles": [
         {
@@ -27,13 +27,6 @@
           "url": "https://gamedrive.jp/news/1798070486",
           "source": "ゲームドライブ",
           "publishedAt": "2026-12-24T02:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
-          "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
-          "source": "Infoseek",
-          "publishedAt": "2026-12-24T00:15:23.000Z",
           "isPR": false
         },
         {
@@ -55,6 +48,34 @@
           "url": "https://news.dellows.jp/1825141/",
           "source": "Dellows News",
           "publishedAt": "2026-12-23T10:08:40.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "7d52959dae93",
+      "title": "プレスリリース：［ラグナロク：アドベンチャーズ］「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！（PR TIMES）",
+      "summary": "",
+      "url": "https://mainichi.jp/articles/20261224/pr1/00m/020/001000c",
+      "image": "https://prcdn.freetls.fastly.net/release_image/25063/2224/25063-2224-fdaeb49355cb1dbb4bff1a331189b4ce-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "leadSource": "毎日新聞",
+      "publishedAt": "2026-12-24T00:22:49.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "news"
+      ],
+      "keywords": [
+        "マイタウン",
+        "新機能",
+        "多数登場"
+      ],
+      "articles": [
+        {
+          "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
+          "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
+          "source": "Excite エキサイト",
+          "publishedAt": "2026-12-24T00:15:00.000Z",
           "isPR": false
         }
       ]
@@ -93,7 +114,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f4d1125790b7",
@@ -136,13 +157,32 @@
       "isNew": false
     },
     {
+      "id": "7d52959dae93",
+      "title": "プレスリリース：［ラグナロク：アドベンチャーズ］「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！（PR TIMES）",
+      "url": "https://mainichi.jp/articles/20261224/pr1/00m/020/001000c",
+      "host": "mainichi.jp",
+      "source": "毎日新聞",
+      "summary": "",
+      "publishedAt": "2026-12-24T00:22:49.000Z",
+      "image": "",
+      "scope": "ragad",
+      "categories": [
+        "news"
+      ],
+      "systems": [
+        "town"
+      ],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "b5f78cc4ff02",
       "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
       "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
       "host": "prtimes.com",
-      "source": "Infoseek",
+      "source": "Excite エキサイト",
       "summary": "",
-      "publishedAt": "2026-12-24T00:15:23.000Z",
+      "publishedAt": "2026-12-24T00:15:00.000Z",
       "image": "https://prcdn.freetls.fastly.net/release_image/25063/2224/25063-2224-fdaeb49355cb1dbb4bff1a331189b4ce-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "scope": "ragad",
       "categories": [
@@ -249,6 +289,23 @@
       "isNew": false
     },
     {
+      "id": "0332d671de1d",
+      "title": "『ラグナロクオンライン』正月イベント開始。七福招来や年末年始の163時間無料プレイを案内",
+      "url": "https://gamedrive.jp/news/1797912345",
+      "host": "gamedrive.jp",
+      "source": "ゲームドライブ",
+      "summary": "",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "image": "https://gamedrive.jp/img/common/editorial/ro-clean-0-20d29ba8b24ec53436568a86.png",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "ff79578da60e",
       "title": "「ラグナロクオンライン」お正月イベント「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」が開催！ (全2枚)",
       "url": "https://www.gamer.ne.jp/news/202612220037/image/1/",
@@ -266,14 +323,14 @@
       "isNew": false
     },
     {
-      "id": "7215daebe80a",
-      "title": "『ラグナロクオンライン』正月イベント「アマツ喜気羊羊詣で」開催、三が日は餅つき大会も",
-      "url": "https://appget.com/c/news/2000080/59ff74cbd305efcba0af/",
-      "host": "appget.com",
-      "source": "アプリゲット",
+      "id": "dfa69128d5ad",
+      "title": "【ラグナロクオンライン】干支神さまと光来山で新年を祝おう！「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」開催！",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000002222_000025063/",
+      "host": "news.infoseek.co.jp",
+      "source": "Infoseek",
       "summary": "",
-      "publishedAt": "2026-12-22T02:41:44.000Z",
-      "image": "https://appget.com/news/59ff74cbd305efcba0af/images/dfd478e3427b35639c19fc8df104157c81018cd71246747a0214cf6e5c91047e",
+      "publishedAt": "2026-12-22T04:45:33.000Z",
+      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
       "scope": "series",
       "categories": [
         "event"
@@ -291,23 +348,6 @@
       "summary": "",
       "publishedAt": "2026-12-22T02:17:24.000Z",
       "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1791297_1.jpg",
-      "scope": "series",
-      "categories": [
-        "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "dfa69128d5ad",
-      "title": "【ラグナロクオンライン】干支神さまと光来山で新年を祝おう！「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」開催！",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000002222_000025063/",
-      "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
-      "summary": "",
-      "publishedAt": "2026-12-22T02:17:24.000Z",
-      "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
       "scope": "series",
       "categories": [
         "event"

@@ -1,5 +1,20 @@
 [
  {
+  "id": "0332d671de1d",
+  "title": "『ラグナロクオンライン』正月イベント開始。七福招来や年末年始の163時間無料プレイを案内",
+  "url": "https://gamedrive.jp/news/1797912345",
+  "host": "gamedrive.jp",
+  "source": "ゲームドライブ",
+  "summary": "",
+  "publishedAt": "2026-12-22T10:00:00.000Z",
+  "image": "https://gamedrive.jp/img/common/editorial/ro-clean-0-20d29ba8b24ec53436568a86.png",
+  "scope": "series",
+  "categories": [
+   "event"
+  ],
+  "systems": []
+ },
+ {
   "id": "ff79578da60e",
   "title": "「ラグナロクオンライン」お正月イベント「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」が開催！ (全2枚)",
   "url": "https://www.gamer.ne.jp/news/202612220037/image/1/",
@@ -15,6 +30,21 @@
   "systems": []
  },
  {
+  "id": "dfa69128d5ad",
+  "title": "【ラグナロクオンライン】干支神さまと光来山で新年を祝おう！「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」開催！",
+  "url": "https://news.infoseek.co.jp/article/prtimes_000002222_000025063/",
+  "host": "news.infoseek.co.jp",
+  "source": "Infoseek",
+  "summary": "",
+  "publishedAt": "2026-12-22T04:45:33.000Z",
+  "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+  "scope": "series",
+  "categories": [
+   "event"
+  ],
+  "systems": []
+ },
+ {
   "id": "7215daebe80a",
   "title": "『ラグナロクオンライン』正月イベント「アマツ喜気羊羊詣で」開催、三が日は餅つき大会も",
   "url": "https://appget.com/c/news/2000080/59ff74cbd305efcba0af/",
@@ -23,21 +53,6 @@
   "summary": "",
   "publishedAt": "2026-12-22T02:41:44.000Z",
   "image": "https://appget.com/news/59ff74cbd305efcba0af/images/dfd478e3427b35639c19fc8df104157c81018cd71246747a0214cf6e5c91047e",
-  "scope": "series",
-  "categories": [
-   "event"
-  ],
-  "systems": []
- },
- {
-  "id": "dfa69128d5ad",
-  "title": "【ラグナロクオンライン】干支神さまと光来山で新年を祝おう！「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」開催！",
-  "url": "https://news.infoseek.co.jp/article/prtimes_000002222_000025063/",
-  "host": "news.infoseek.co.jp",
-  "source": "Infoseek",
-  "summary": "",
-  "publishedAt": "2026-12-22T02:17:24.000Z",
-  "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
   "scope": "series",
   "categories": [
    "event"
