@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T01:48:27.982Z",
-  "updateGapMin": 274,
+  "updatedAt": "2026-12-25T08:25:35.457Z",
+  "updateGapMin": 293,
   "topics": [
     {
       "id": "f4d1125790b7",
@@ -74,14 +74,31 @@
         {
           "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
           "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
-          "source": "Excite エキサイト",
-          "publishedAt": "2026-12-24T00:15:00.000Z",
+          "source": "Infoseek",
+          "publishedAt": "2026-12-24T00:15:23.000Z",
           "isPR": false
         }
       ]
     }
   ],
   "items": [
+    {
+      "id": "277de654cd91",
+      "title": "ラグナロク：アドベンチャーズ｜セルラン売上と評価、アプリ情報まとめ",
+      "url": "https://appmedia.jp/app_review/80684857",
+      "host": "appmedia.jp",
+      "source": "AppMedia",
+      "summary": "",
+      "publishedAt": "2026-12-25T04:25:56.000Z",
+      "image": "https://appmedia.jp/wp-content/uploads/2026/08/main_result-35.webp",
+      "scope": "ragad",
+      "categories": [
+        "guide"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "e69c35d48e0e",
       "title": "【プレイレビュー】『ラグナロク：ニューワールド』泳いで登って大冒険！シリーズ初のオープンワールドで、懐かしくも新しい『ラグナロク』の世界をCBTで体験",
@@ -173,16 +190,16 @@
         "town"
       ],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b5f78cc4ff02",
       "title": "【ラグナロク：アドベンチャーズ】「マイタウン」に新機能が多数登場し、街づくりと冒険がさらに充実！",
       "url": "https://prtimes.com/main/html/rd/p/000002224.000025063.html",
       "host": "prtimes.com",
-      "source": "Excite エキサイト",
+      "source": "Infoseek",
       "summary": "",
-      "publishedAt": "2026-12-24T00:15:00.000Z",
+      "publishedAt": "2026-12-24T00:15:23.000Z",
       "image": "https://prcdn.freetls.fastly.net/release_image/25063/2224/25063-2224-fdaeb49355cb1dbb4bff1a331189b4ce-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "scope": "ragad",
       "categories": [
@@ -289,47 +306,13 @@
       "isNew": false
     },
     {
-      "id": "0332d671de1d",
-      "title": "『ラグナロクオンライン』正月イベント開始。七福招来や年末年始の163時間無料プレイを案内",
-      "url": "https://gamedrive.jp/news/1797912345",
-      "host": "gamedrive.jp",
-      "source": "ゲームドライブ",
-      "summary": "",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "image": "https://gamedrive.jp/img/common/editorial/ro-clean-0-20d29ba8b24ec53436568a86.png",
-      "scope": "series",
-      "categories": [
-        "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": true
-    },
-    {
-      "id": "ff79578da60e",
-      "title": "「ラグナロクオンライン」お正月イベント「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」が開催！ (全2枚)",
-      "url": "https://www.gamer.ne.jp/news/202612220037/image/1/",
-      "host": "gamer.ne.jp",
-      "source": "Gamer",
-      "summary": "",
-      "publishedAt": "2026-12-22T06:34:28.000Z",
-      "image": "",
-      "scope": "series",
-      "categories": [
-        "event"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
       "id": "dfa69128d5ad",
       "title": "【ラグナロクオンライン】干支神さまと光来山で新年を祝おう！「お正月2027 めぇいっぱい！ アマツ喜気羊羊詣で」開催！",
       "url": "https://news.infoseek.co.jp/article/prtimes_000002222_000025063/",
       "host": "news.infoseek.co.jp",
-      "source": "Infoseek",
+      "source": "ニコニコニュース",
       "summary": "",
-      "publishedAt": "2026-12-22T04:45:33.000Z",
+      "publishedAt": "2026-12-22T11:15:18.000Z",
       "image": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
       "scope": "series",
       "categories": [
@@ -340,14 +323,14 @@
       "isNew": false
     },
     {
-      "id": "9fb0f3564c2f",
-      "title": "ラグナロクオンライン、アマツで正月イベント 年末年始にRAGホーダイも",
-      "url": "https://news.dellows.jp/1791297/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
+      "id": "0332d671de1d",
+      "title": "『ラグナロクオンライン』正月イベント開始。七福招来や年末年始の163時間無料プレイを案内",
+      "url": "https://gamedrive.jp/news/1797912345",
+      "host": "gamedrive.jp",
+      "source": "ゲームドライブ",
       "summary": "",
-      "publishedAt": "2026-12-22T02:17:24.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1791297_1.jpg",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "image": "https://gamedrive.jp/img/common/editorial/ro-clean-0-20d29ba8b24ec53436568a86.png",
       "scope": "series",
       "categories": [
         "event"
