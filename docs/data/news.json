@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T01:04:53.798Z",
-  "updateGapMin": 293,
+  "updatedAt": "2026-12-26T07:12:21.005Z",
+  "updateGapMin": 310,
   "topics": [
     {
       "id": "f4d1125790b7",
@@ -10,8 +10,8 @@
       "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/18047/rectangle/67867.png?t=1798079232",
       "leadSource": "GameWith",
       "publishedAt": "2026-12-24T02:27:06.000Z",
-      "sourceCount": 5,
-      "articleCount": 5,
+      "sourceCount": 4,
+      "articleCount": 4,
       "categories": [
         "guide",
         "news"
@@ -41,13 +41,6 @@
           "url": "https://appget.com/c/news/2000100/f70338c88636e8eb714a/",
           "source": "アプリゲット",
           "publishedAt": "2026-12-23T10:20:36.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『ラグナロク：アドベンチャーズ』に新機能、マイタウンに釣り場など",
-          "url": "https://news.dellows.jp/1825141/",
-          "source": "Dellows News",
-          "publishedAt": "2026-12-23T10:08:40.000Z",
           "isPR": false
         }
       ]
@@ -82,6 +75,23 @@
     }
   ],
   "items": [
+    {
+      "id": "42e8faf04e80",
+      "title": "＜画像11 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52050.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-25T13:55:30.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "277de654cd91",
       "title": "ラグナロク：アドベンチャーズ｜セルラン売上と評価、アプリ情報まとめ",
@@ -282,26 +292,6 @@
         "news"
       ],
       "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "8b1720df10ef",
-      "title": "『ラグナロク：アドベンチャーズ』に新機能、マイタウンに釣り場など",
-      "url": "https://news.dellows.jp/1825141/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
-      "summary": "",
-      "publishedAt": "2026-12-23T10:08:40.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1825141_1.jpg",
-      "scope": "ragad",
-      "categories": [
-        "news"
-      ],
-      "systems": [
-        "town",
-        "fishing"
-      ],
       "viaGoogle": false,
       "isNew": false
     }
