@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T14:13:49.838Z",
-  "updateGapMin": 367,
+  "updatedAt": "2026-12-26T18:54:31.574Z",
+  "updateGapMin": 310,
   "topics": [
     {
       "id": "f4d1125790b7",
@@ -239,7 +239,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     }
   ]
 }
