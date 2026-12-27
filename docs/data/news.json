@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-27T19:52:32.923Z",
-  "updateGapMin": 276,
+  "updatedAt": "2026-12-27T23:24:48.785Z",
+  "updateGapMin": 222,
   "topics": [],
   "items": [
     {
-      "id": "9fb0f3564c2f",
-      "title": "ラグナロクオンライン、アマツで正月イベント 年末年始にRAGホーダイも",
-      "url": "https://news.dellows.jp/1791297/",
-      "host": "news.dellows.jp",
-      "source": "Dellows News",
+      "id": "17dfeebc3b46",
+      "title": "コスプレ美女多数！「ラグナロク ファン感謝祭」レポ",
+      "url": "https://www.walkerplus.com/article/6341/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
       "summary": "",
-      "publishedAt": "2026-12-27T12:03:06.000Z",
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1791297_1.jpg",
+      "publishedAt": "2026-12-27T06:45:51.000Z",
+      "image": "https://news.walkerplus.com/article/6341/15147_615.jpg",
       "scope": "series",
       "categories": [
-        "event"
+        "news"
       ],
       "systems": [],
       "viaGoogle": false,
@@ -47,23 +47,6 @@
       "publishedAt": "2026-12-25T04:25:56.000Z",
       "image": "https://appmedia.jp/wp-content/uploads/2026/08/main_result-35.webp",
       "scope": "ragad",
-      "categories": [
-        "guide"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "0f2b0645604a",
-      "title": "【ラグナロクX】精霊の効果と育成方法【ROX】",
-      "url": "https://gamewith.jp/ragnarokx/588020",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-25T04:15:02.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588020.png?date=1794899127",
-      "scope": "series",
       "categories": [
         "guide"
       ],
