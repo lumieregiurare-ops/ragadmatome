@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-27T15:16:18.361Z",
-  "updateGapMin": 281,
+  "updatedAt": "2026-12-27T19:52:32.923Z",
+  "updateGapMin": 276,
   "topics": [],
   "items": [
+    {
+      "id": "9fb0f3564c2f",
+      "title": "ラグナロクオンライン、アマツで正月イベント 年末年始にRAGホーダイも",
+      "url": "https://news.dellows.jp/1791297/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-27T12:03:06.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1791297_1.jpg",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "42e8faf04e80",
       "title": "＜画像11 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
@@ -49,23 +66,6 @@
       "scope": "series",
       "categories": [
         "guide"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "2be2f6b6084d",
-      "title": "『ラグナロクオンライン』はeスポーツ元年のずっと前からeスポーツだった。観戦ツールも高額賞金もなし、力技と工夫で解決してきたド根性大会づくり",
-      "url": "https://app.famitsu.com/article/202612/98111",
-      "host": "app.famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-24T19:51:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/98111/thumbnail_DTTY.jpg?x=1280",
-      "scope": "series",
-      "categories": [
-        "news"
       ],
       "systems": [],
       "viaGoogle": false,
