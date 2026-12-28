@@ -1,8 +1,42 @@
 {
-  "updatedAt": "2026-12-28T03:04:39.415Z",
-  "updateGapMin": 220,
+  "updatedAt": "2026-12-28T11:13:27.791Z",
+  "updateGapMin": 276,
   "topics": [],
   "items": [
+    {
+      "id": "964a9d6dc41d",
+      "title": "オープンワールドMMO新作『ラグナロク：ニューワールド』テスター募集",
+      "url": "https://www.gamemeca.com/ja/view.php?gid",
+      "host": "gamemeca.com",
+      "source": "게임메카",
+      "summary": "",
+      "publishedAt": "2026-12-28T05:44:04.000Z",
+      "image": "https://cdn.gamemeca.com/g17/images/common/meca_logo_sns.gif",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
+      "id": "8155a157ad86",
+      "title": "【グラブル】ラグナロク(イド剣)の評価/必要本数と編成例【グランブルーファンタジー】",
+      "url": "https://xn--bck3aza1a2if6kra4ee0hf.gamewith.jp/article/show/586226",
+      "host": "xn--bck3aza1a2if6kra4ee0hf.gamewith.jp",
+      "source": "グラブル攻略wiki",
+      "summary": "",
+      "publishedAt": "2026-12-28T03:42:34.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586226.png?date=1793415910",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "9fb0f3564c2f",
       "title": "ラグナロクオンライン、アマツで正月イベント 年末年始にRAGホーダイも",
@@ -18,7 +52,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17dfeebc3b46",
@@ -49,23 +83,6 @@
       "scope": "series",
       "categories": [
         "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "277de654cd91",
-      "title": "ラグナロク：アドベンチャーズ｜セルラン売上と評価、アプリ情報まとめ",
-      "url": "https://appmedia.jp/app_review/80684857",
-      "host": "appmedia.jp",
-      "source": "AppMedia",
-      "summary": "",
-      "publishedAt": "2026-12-25T04:25:56.000Z",
-      "image": "https://appmedia.jp/wp-content/uploads/2026/08/main_result-35.webp",
-      "scope": "ragad",
-      "categories": [
-        "guide"
       ],
       "systems": [],
       "viaGoogle": false,
