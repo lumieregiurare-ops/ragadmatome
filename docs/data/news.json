@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-27T23:24:48.785Z",
-  "updateGapMin": 222,
+  "updatedAt": "2026-12-28T03:04:39.415Z",
+  "updateGapMin": 220,
   "topics": [],
   "items": [
+    {
+      "id": "9fb0f3564c2f",
+      "title": "ラグナロクオンライン、アマツで正月イベント 年末年始にRAGホーダイも",
+      "url": "https://news.dellows.jp/1791297/",
+      "host": "news.dellows.jp",
+      "source": "Dellows News",
+      "summary": "",
+      "publishedAt": "2026-12-27T12:03:06.000Z",
+      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1791297_1.jpg",
+      "scope": "series",
+      "categories": [
+        "event"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "17dfeebc3b46",
       "title": "コスプレ美女多数！「ラグナロク ファン感謝祭」レポ",
@@ -18,7 +35,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "42e8faf04e80",
