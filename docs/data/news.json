@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-29T12:11:16.962Z",
-  "updateGapMin": 386,
+  "updatedAt": "2026-12-29T20:01:33.137Z",
+  "updateGapMin": 470,
   "topics": [],
   "items": [
+    {
+      "id": "ad8f0aba5b78",
+      "title": "＜画像15 / 20＞キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/image52054.html",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-29T10:30:34.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
     {
       "id": "964a9d6dc41d",
       "title": "オープンワールドMMO新作『ラグナロク：ニューワールド』テスター募集",
@@ -29,23 +46,6 @@
       "summary": "",
       "publishedAt": "2026-12-27T06:45:51.000Z",
       "image": "https://news.walkerplus.com/article/6341/15147_615.jpg",
-      "scope": "series",
-      "categories": [
-        "news"
-      ],
-      "systems": [],
-      "viaGoogle": false,
-      "isNew": false
-    },
-    {
-      "id": "2be2f6b6084d",
-      "title": "『ラグナロクオンライン』はeスポーツ元年のずっと前からeスポーツだった。観戦ツールも高額賞金もなし、力技と工夫で解決してきたド根性大会づくり",
-      "url": "https://app.famitsu.com/article/202612/98111",
-      "host": "app.famitsu.com",
-      "source": "ファミ通",
-      "summary": "",
-      "publishedAt": "2026-12-26T14:47:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/98111/thumbnail_DTTY.jpg?x=1280",
       "scope": "series",
       "categories": [
         "news"
