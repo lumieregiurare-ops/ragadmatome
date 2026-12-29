@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:32:09.596Z",
+  "updatedAt": "2026-12-29T03:57:54.420Z",
   "updateGapMin": 276,
   "topics": [],
   "items": [
@@ -78,7 +78,7 @@
       "host": "app.famitsu.com",
       "source": "ファミ通",
       "summary": "",
-      "publishedAt": "2026-12-26T03:00:00.000Z",
+      "publishedAt": "2026-12-26T14:47:00.000Z",
       "image": "https://cimg.kgl-systems.io/camion/files/98111/thumbnail_DTTY.jpg?x=1280",
       "scope": "series",
       "categories": [
@@ -86,7 +86,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     }
   ]
 }
