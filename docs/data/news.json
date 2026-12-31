@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:30:56.760Z",
+  "updatedAt": "2026-12-31T09:49:21.573Z",
   "updateGapMin": 360,
   "topics": [],
   "items": [
@@ -38,21 +38,22 @@
       "isNew": false
     },
     {
-      "id": "964a9d6dc41d",
-      "title": "オープンワールドMMO新作『ラグナロク：ニューワールド』テスター募集",
-      "url": "https://www.gamemeca.com/ja/view.php?gid",
-      "host": "gamemeca.com",
-      "source": "게임메카",
+      "id": "df610b83fb4a",
+      "title": "【ラグナロクX】選ばれし者の戦い(XKVM)イベントまとめ【ROX】",
+      "url": "https://gamewith.jp/ragnarokx/497244",
+      "host": "gamewith.jp",
+      "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-28T05:44:04.000Z",
-      "image": "https://cdn.gamemeca.com/g17/images/common/meca_logo_sns.gif",
+      "publishedAt": "2026-12-29T07:27:29.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/497244.png?date=1778828029",
       "scope": "series",
       "categories": [
-        "news"
+        "guide",
+        "event"
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": false
+      "isNew": true
     }
   ]
 }
