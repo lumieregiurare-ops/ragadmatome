@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T09:49:21.573Z",
-  "updateGapMin": 360,
+  "updatedAt": "2026-12-31T17:39:11.644Z",
+  "updateGapMin": 404,
   "topics": [],
   "items": [
     {
@@ -38,6 +38,23 @@
       "isNew": false
     },
     {
+      "id": "2f3f46e4e4c3",
+      "title": "キュートなモンスターも！「ラグナロク」感謝祭に本格コスプレイヤー集結",
+      "url": "https://www.walkerplus.com/article/14387/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "image": "https://news.walkerplus.com/article/14387/52040_615.jpg",
+      "scope": "series",
+      "categories": [
+        "news"
+      ],
+      "systems": [],
+      "viaGoogle": false,
+      "isNew": true
+    },
+    {
       "id": "df610b83fb4a",
       "title": "【ラグナロクX】選ばれし者の戦い(XKVM)イベントまとめ【ROX】",
       "url": "https://gamewith.jp/ragnarokx/497244",
@@ -53,7 +70,7 @@
       ],
       "systems": [],
       "viaGoogle": false,
-      "isNew": true
+      "isNew": false
     }
   ]
 }
